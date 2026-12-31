@@ -44,7 +44,7 @@ With an email connector, Claude can do most of this.
 
 1. Search the last few months for marketing email. Count by sender, and show the top 20 or so as a list: sender, how many, and a suggestion to keep or stop. Don't open or summarize personal mail.
 2. The user picks. One yes covers the list they approved, and nothing else.
-3. **Real companies they recognize:** unsubscribe. In Gmail on a computer, More > Manage subscriptions lists them in one place: https://support.google.com/mail/answer/15621070. It can take a few days. Prefer the mail provider's own unsubscribe button to a link inside the message.
+3. **Real companies they recognize:** unsubscribe. In Gmail on a computer, More > Manage subscriptions lists them in one place: https://support.google.com/mail/answer/15621070. It can take a few days. Prefer the mail provider's own unsubscribe button to a link inside the message. Do one sender at a time, and check that the box names the right sender before you confirm. Some senders only allow it on their own website: open it from Gmail's button, and never enter a password there.
 4. **Senders they don't recognize:** never click unsubscribe, because it can confirm that the address is in use or lead to a scam page. Report it as spam instead.
 5. Offer to archive the old messages from those senders. Never delete them unless the user asks, and don't create filters or rules without a yes.
 

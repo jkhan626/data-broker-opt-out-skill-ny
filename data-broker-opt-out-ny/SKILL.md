@@ -17,7 +17,7 @@ The work has five steps. A user may start at the beginning, or ask for any step 
 | 4. Submit | "Use Chrome to go to each site and submit my request" | Submitted requests, and a tracker |
 | 5. Speak up | "Email my representatives", "find petitions I can sign" | Emails sent to their officials, and petitions filled in and ready to sign |
 
-**New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. If they live in another state, use the standard steps.
+**New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. Early on, ask whether you can set up Google's "Results about you" for them, and do it once they say yes. If they live in another state, use the standard steps.
 
 If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. They don't need the steps above.
 
@@ -197,7 +197,7 @@ Open the user's tracker and work from it alone. If its layout is different from 
 
 ## Finishing
 
-For New York residents, make sure step 5 was offered. Make sure Google's "Results about you" was offered for every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
+For New York residents, make sure step 5 was offered. Make sure you offered to set up Google's "Results about you" for them, and requested removal of every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
 
 Search the High priority sites again to see whether the listings are gone, once the time each site gave has passed. Give the totals by status and what's still waiting.
 

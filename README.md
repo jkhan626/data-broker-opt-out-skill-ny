@@ -19,7 +19,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
-- Uses Google's free "Results about you" tool to hide the listings that stay up. The page still exists, but it's harder to find.
+- Sets up Google's free "Results about you" tool for you, once you say it's OK, to hide the listings that stay up. The page still exists, but it's harder to find.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.

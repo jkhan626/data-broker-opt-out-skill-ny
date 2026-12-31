@@ -15,7 +15,7 @@ Tell the user this at the start, in a sentence or two, so refusals don't come as
 ## Order of work
 
 1. **Sites that accept New Yorkers.** Do these first.
-2. **Google's "Results about you".** Do this for everyone. It matters most for listings on sites that refuse.
+2. **Google's "Results about you".** Offer to set this up for everyone, early, because the first check takes a few hours. It matters most for listings on sites that refuse.
 3. **Sites not tested yet.** Test one form per company or shared form.
 4. **Sites that refuse.** Log them, and don't spend the user's time there.
 5. **Speaking up.** Offer to write to their representatives and find petitions.
@@ -48,11 +48,18 @@ Don't use an appeal, a "right to delete" or a "right to know" form that asks the
 
 This doesn't depend on the user's state. It hides a page from Google Search when it shows their address, phone or email. The page itself stays up, and other search engines may still show it. Say that clearly, and never record it as a removal by the broker.
 
-1. The user signs in to their own Google Account and opens https://myactivity.google.com/results-about-you. Help: https://support.google.com/websearch/answer/12719076
-2. They enter their name, addresses, phone numbers and emails, and turn on notifications. The form also offers fields for Social Security, passport and driver's license numbers. These are optional: never enter them.
-3. In "To review", they pick **Request to remove** for each people-search result. Label the tab **👉 YOU: Google (review results)** if they need to do it.
-4. For a listing that isn't shown there, search Google for the name and city, open the three-dot menu beside the result, and choose **Remove result**.
-5. Google emails its decision. Track these in their own rows, named "Google: Site name".
+**Ask once, then do it for them.** Say something like: "Is it OK if I set up Google's 'Results about you' for you? I'd enter your name, home address, phone number and email, so that Google can find search results that show them. Then I'd ask Google to remove the people-search ones." Use the details they've already given, and ask only for what's missing. Don't leave this as homework unless they'd rather do it themselves.
+
+After a yes, in the user's Chrome:
+
+1. Open https://myactivity.google.com/results-about-you. Help: https://support.google.com/websearch/answer/12719076. If it asks for a sign-in, label the tab **👉 YOU: Google (sign in)**, and carry on when they've done it.
+2. Select **Get started**. Enter the name, then the address (pick the matching suggestion), phone number and email. Add past addresses or other numbers if the user gives them.
+3. On "Protect your ID numbers", select **Skip for now**. Never enter a Social Security, passport or driver's license number.
+4. On "Confirm the details", check every line against what the user gave you. Leave email alerts on, tick the box saying that the info belongs to them, and select **Save**. If anything there isn't theirs, fix it first.
+5. The first check usually takes under 6 hours. Record it in the tracker, and tell the user that you'll finish when they come back or ask you to check.
+6. When results are ready, open the same page and choose **Request to remove** for each people-search result. The yes in the first step covers those. Ask before removing anything else, such as a work page, a news story or the user's own site.
+7. For a listing that isn't shown there, search Google for the name and city, open the three-dot menu beside the result, and choose **Remove result**.
+8. Google emails its decision. Track these in their own rows, named "Google: Site name".
 
 If a broker did remove a listing but Google still shows it, use https://search.google.com/search-console/remove-outdated-content.
 
