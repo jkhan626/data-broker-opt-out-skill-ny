@@ -14,7 +14,7 @@ Tell the user this at the start, in a sentence or two, so refusals don't come as
 
 ## Order of work
 
-1. **Sites that accept New Yorkers.** Do these first.
+1. **Sites that accept New Yorkers.** Do these first. Within each group, use "Order within High" in `prioritizing.md`.
 2. **Google's "Results about you".** Offer to set this up for everyone, early, because the first check takes a few hours. It matters most for listings on sites that refuse.
 3. **Sites not tested yet.** Test one form per company or shared form.
 4. **Sites that refuse.** Log them, and don't spend the user's time there.
@@ -60,7 +60,7 @@ Don't use an appeal, a "right to delete" or a "right to know" form that asks the
 
 This doesn't depend on the user's state. It hides a page from Google Search when it shows their address, phone or email. The page itself stays up, and other search engines may still show it. Say that clearly, and never record it as a removal by the broker.
 
-**Ask once, then do it for them.** Say something like: "Is it OK if I set up Google's 'Results about you' for you? I'd enter your name, home address, phone number and email, so that Google can find search results that show them. Then I'd ask Google to remove the people-search ones." Use the details they've already given, and ask only for what's missing. Don't leave this as homework unless they'd rather do it themselves.
+**Ask once, then do it for them.** If the one-step start already got a yes, use that and don't ask again. Otherwise, say something like: "Is it OK if I set up Google's 'Results about you' for you? I'd enter your name, home address, phone number and email, so that Google can find search results that show them. Then I'd ask Google to remove the people-search ones." Use the details they've already given, and ask only for what's missing. Don't leave this as homework unless they'd rather do it themselves.
 
 After a yes, in the user's Chrome:
 
@@ -71,7 +71,7 @@ After a yes, in the user's Chrome:
 5. The first check usually takes under 6 hours. Record it in the tracker, and tell the user that you'll finish when they come back or ask you to check.
 6. When results are ready, open the same page and choose **Request to remove** for each people-search result. The yes in the first step covers those. Ask before removing anything else, such as a work page, a news story or the user's own site.
 7. For a listing that isn't shown there, search Google for the name and city, open the three-dot menu beside the result, and choose **Remove result**.
-8. Google emails when it finds new results and when it decides on a request. Search the mailbox for these each time you check for replies: mail from google.com that mentions "Results about you" or a removal request. Read each one, and confirm it on the page above by going there directly, because scammers copy Google's emails. Track decisions in their own rows, named "Google: Site name", then mark the emails read and archive them.
+8. Google emails when it finds new results and when it decides on a request. Search the mailbox for these each time you check for replies: mail from google.com that mentions "Results about you" or a removal request. Read each one, and confirm it on the page above by going there directly, because scammers copy Google's emails. An approval may be for "query-based removal". That hides the page only when someone searches for the user's name, so it can still show up in other searches. Tell the user which kind they got. Track decisions in their own rows, named "Google: Site name", then mark the emails read and archive them.
 
 If a broker did remove a listing but Google still shows it, use https://search.google.com/search-console/remove-outdated-content.
 

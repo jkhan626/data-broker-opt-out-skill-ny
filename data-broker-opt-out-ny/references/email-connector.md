@@ -48,7 +48,7 @@ The app may ask the user to approve each email, depending on their settings. Tha
 
 ## Keep it out of the main inbox
 
-Ask once, before the first form or email goes out: "Can I keep your inbox tidy while I do this? I'd read the emails this brings in, including Google's and any that land in Spam, put them in their own folder, then mark them read and archive them once they're dealt with. I won't delete anything." If they agree, set it up before you send. That yes covers mail about this work only, for as long as the work goes on.
+Ask once, before the first form or email goes out, unless the one-step start already got a yes: "Can I keep your inbox tidy while I do this? I'd read the emails this brings in, including Google's and any that land in Spam, put them in their own folder, then mark them read and archive them once they're dealt with. I won't delete anything." If they agree, set it up before you send. That yes covers mail about this work only, for as long as the work goes on.
 
 ### 1. Make one place for it
 
@@ -64,7 +64,7 @@ In Outlook, use a folder instead of a category. A category only tags the message
 
 ### 2. Sort new mail automatically
 
-If you can create a filter or rule, make a narrow one. Show it to the user before you save it.
+If you can create a filter or rule, make a narrow one. If the one-step start got a yes for it, save it and tell the user what it does. Otherwise, show it to the user before you save it.
 
 - **Match:** the subject line you used on the requests, or mail from the exact addresses you wrote to.
 - **Do:** apply the label or move to the folder, and keep it out of the inbox.

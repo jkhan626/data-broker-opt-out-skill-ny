@@ -4,7 +4,7 @@ Many sites email a link or code after a form is submitted, often within a minute
 
 ## Ask once, before the first form
 
-Ask: "Many sites will email a link or code to confirm each request. Can I open those links and enter those codes for the requests you've approved?"
+If the one-step start already got a yes for this, skip the question. Otherwise, ask: "Many sites will email a link or code to confirm each request. Can I open those links and enter those codes for the requests you've approved?"
 
 One yes covers every request the user approved. It doesn't cover accounts, new personal details, or a request that isn't in the tracker.
 

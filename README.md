@@ -70,7 +70,7 @@ You see every email before it goes out, and you press the button on each petitio
 
 ## How it works
 
-To begin, Claude asks for your **full name**, your **city and state**, and which **category** to work through: People search, Background checks, Marketing, Credit and financial, Public records, or Other.
+To begin, Claude asks for your **full name**, your **city and state**, and your **email address**. It starts with people-search sites, because anyone can see those. You can also ask for another **category**: Background checks, Marketing, Credit and financial, Public records, or Other.
 
 1. **Find.** Claude searches the web and the major people-search sites, and lists each one that shows your information: what it shows, and the exact opt-out link. It looks each site up across every category in the broker list to find that link, and checks the site itself if there's no entry. Sites that visibly have your data are marked **High priority**. Then you choose whether to go further. If you do, Claude ranks the rest of the category you picked: the biggest and most visible sites are **Medium**, and the others are **Low**. These companies aren't known to have your information.
 2. **Write.** You get a ready-to-send request for each site, in the format it needs: a form, an email, or a link to visit and confirm.
