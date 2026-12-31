@@ -31,11 +31,20 @@ One New York resident's results. "Accepted" means that the request went in, not 
 | Site | Result | Notes |
 | --- | --- | --- |
 | Spokeo | Accepted | Needs the listing link and an email. The user does the CAPTCHA. Open the emailed link. The page may not show a success message, so check the listing after the 24-48 hours it gives |
-| Radaris | Accepted | Use https://radaris.com/control-privacy. The "control my info" route leads to a paid service. It takes one profile link at a time, so look for duplicate profiles. It sends an email link to finish |
+| Radaris | Accepted | Use https://radaris.com/control-privacy. The "control my info" route leads to a paid service. It takes one profile link at a time, so look for duplicate profiles. It sends an email link to finish, which can take hours to arrive. That page has a human check and a Confirm button. After it, a page about Radaris and a survey appear: select **Next**, and skip the survey |
 | ThatsThem | Accepted | Asks for street address and phone, so get a yes for those first |
 | FastPeopleSearch, CyberBackgroundChecks, SearchPeopleFree, SmartBackgroundChecks, AdvancedBackgroundChecks, PeopleFinders, FamilyTreeNow | Refused | The form rejects New York. All seven also answer emails with an automatic reply saying that they don't take privacy requests by email. The first five belong to one company, Mississippi Tornado Alley LLC. The separate privacy addresses that it and FamilyTreeNow list in California's data broker registry gave the same automatic reply |
 
 BeenVerified, Whitepages, MyLife, Nuwber, USPhoneBook, ClustrMaps and the PeopleConnect sites (Intelius, TruthFinder, Instant Checkmate) weren't tested. Say so, and try them.
+
+**A second source agrees about refusals.** The [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), kept by the journalist Yael Grauer, dropped FastPeopleSearch, FamilyTreeNow, USPhoneBook, CyberBackgroundChecks and TruePeopleSearch.com in December 2026, because they don't remove addresses for people in states without a privacy law. So expect USPhoneBook and TruePeopleSearch to refuse too. Try each once, and only if the user is listed there.
+
+Things that trip people up:
+
+- **Whitepages** calls the user with a code. If they screen or silence unknown callers, they need to turn that off for the call, then turn it back on. The user does this one.
+- **BeenVerified** may accept only one opt-out for each email address.
+- **PeopleConnect** covers Intelius, TruthFinder, Instant Checkmate, US Search and more with one request.
+- **Opting out is free.** Ignore offers of a report, a $1 trial, a membership or paid protection on the way through.
 
 ## Testing a site that might refuse
 
@@ -89,8 +98,19 @@ These are free, and open to residents of any state. The user does the steps that
 | Sales calls | https://www.donotcall.gov or 1-888-382-1222 | Open the emailed link within 72 hours. Calls can take 31 days to stop. It doesn't block scammers, political calls, charities, surveys or debt collectors |
 | Preapproved credit and insurance offers | https://www.optoutprescreen.com or 1-888-567-8688 | Five years online, or permanent by mailed form. It may ask for a Social Security number and birth date: the user enters those, never Claude |
 | Credit freeze | Each bureau's own site: Equifax, Experian, TransUnion | Free. It guards against new accounts in the user's name, and doesn't remove listings. The user does it |
+| Smaller credit files | https://www.innovis.com/personal/securityFreeze and https://www.chexsystems.com (bank accounts) | Worth adding after identity theft. The user does it |
 
 For phone settings, spam texts, marketing email and New York's telemarketing rules, use `spam-calls-email.md`.
+
+## If someone is in danger
+
+If the user mentions stalking, domestic violence or threats, put this first, and don't ask for details.
+
+- **New York's Address Confidentiality Program** gives people a substitute address and forwards their mail for free. It covers survivors of domestic violence, stalking, sexual offenses, trafficking and kidnapping, people in reproductive health care, and members of their household. They must have left their previous home out of fear for their safety if they apply as a survivor. No proof is needed, only a signed statement: https://dos.ny.gov/address-confidentiality or 1-855-350-4595.
+- **LexisNexis** hides records for people at risk. It asks for proof, such as a protective order or a police report: https://consumer.risk.lexisnexis.com/opt or 1-888-497-0011.
+- In an emergency, they should call 911.
+
+The user fills in and signs these. Ask before contacting any broker, because some people prefer to get advice from an advocate first.
 
 ## Speaking up
 

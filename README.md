@@ -6,12 +6,40 @@ This is a New York version of [ghostayame/data-broker-opt-out-skill](https://git
 
 ## Quick start
 
-1. Download **[data-broker-opt-out-ny.skill](https://github.com/jkhan626/data-broker-opt-out-skill-ny/releases/latest/download/data-broker-opt-out-ny.skill)**.
-2. Add it to Claude Desktop. See [Install it](#install-it).
-3. Connect [Claude in Chrome](https://support.claude.com/en/articles/12012173), and your email if you'd like Claude to open the confirmation links.
-4. Start a new chat and say: **"I live in New York. Help me remove my personal information from data brokers."**
+Open a new chat in [Claude Desktop](https://claude.com/download) and paste this:
 
-Claude does most of the work. It renames any tab that needs you to start with **👉 YOU**.
+> https://github.com/jkhan626/data-broker-opt-out-skill-ny
+>
+> Do it for me.
+
+That's it. There's nothing to install. Claude reads the instructions here, asks you one set of questions, and gets to work. It renames any tab that needs you to start with **👉 YOU**.
+
+It works best with [Claude in Chrome](https://support.claude.com/en/articles/12012173) and your [email](#email) connected. If they aren't, Claude shows you how. If you'd like Claude to have the skill in every chat, you can also [install it](#install-it).
+
+## For Claude: when someone shares this link
+
+If the user shared this link and asked you to do it, start now. They don't need to install anything first.
+
+1. Read [SKILL.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/SKILL.md) in full, and follow it from "One-step start". If a tool returns only a summary, get the full text from the raw link, or by downloading this repo.
+2. When it names a file in `references/`, read it from this list:
+   - [breach-check.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/breach-check.md)
+   - [captchas-and-tabs.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/captchas-and-tabs.md)
+   - [confirming-by-email.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/confirming-by-email.md)
+   - [email-connector.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/email-connector.md)
+   - [family.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/family.md)
+   - [finding-listings.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/finding-listings.md)
+   - [loading-the-list.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/loading-the-list.md)
+   - [new-york.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/new-york.md)
+   - [prioritizing.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/prioritizing.md)
+   - [removal-requests.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/removal-requests.md)
+   - [reply-handling.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/reply-handling.md)
+   - [spam-calls-email.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/spam-calls-email.md)
+   - [speak-up.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/speak-up.md)
+   - [tracker.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/tracker.md)
+   - [troubleshooting.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/troubleshooting.md)
+3. If you can't open the raw links, ask the user to [install the skill](#install-it) instead.
+
+"Do it" means start: ask the questions, then search. It doesn't approve sending their details anywhere. That takes the one yes described in SKILL.md.
 
 ## What's different for New York
 
@@ -87,6 +115,8 @@ Many companies take opt-outs by email, and most confirm by email. With a connect
 
 ## Install it
 
+This is optional. Install it if you want Claude to have the skill in every chat, or if pasting the link didn't work.
+
 1. Download [data-broker-opt-out-ny.skill](https://github.com/jkhan626/data-broker-opt-out-skill-ny/releases/latest/download/data-broker-opt-out-ny.skill).
 2. In Claude Desktop, open **Plugins** in the sidebar.
 3. Select **Add**, then **Upload plugin**, and choose the file.
@@ -118,6 +148,10 @@ To check for data breaches:
 
 > Check whether my email was in a data breach, and tell me which passwords to change.
 
+To help a relative:
+
+> Help my mother remove her information from data brokers. She's asked me to, and she's here with me.
+
 Later, to carry on:
 
 > Continue my data broker opt-outs. Here's my tracker.
@@ -136,6 +170,10 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 - Browsers and email carry risks when an AI uses them. Read Anthropic's [guide to using Claude in Chrome safely](https://support.claude.com/en/articles/12902428) first.
 - Use it only for yourself, or for someone who has authorized you.
 
+## Using it with family
+
+The easiest way is for each person to paste the link into their own Claude, and use their own email and Chrome. If you're helping someone, make sure they've agreed, and do one person at a time. Claude keeps a separate tracker for each person.
+
 ## Good to know
 
 - California runs [DROP](https://privacy.ca.gov/drop/), a free service that lets its residents send one deletion request to registered data brokers. It's separate from this skill.
@@ -150,7 +188,11 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 - **How it's used here:** the skill reads the list live. This repo doesn't include a copy.
 - **To add or fix a broker:** contribute to that project, so everyone who uses the list benefits.
 
-**Another tool worth knowing:** [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) by [gary23w](https://github.com/gary23w) is a free Python program that writes and sends legal deletion letters to registered data brokers. We looked at it while working on this version. This skill doesn't include its code or text.
+**Other projects we learned from.** This skill doesn't include their code or text:
+
+- [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) by Yael Grauer: a long-running guide, updated often. It confirmed which sites refuse people in states without a privacy law.
+- [remove-your-data](https://github.com/k7cfo/remove-your-data) by Nick Newsom: a skill for people in any country. It prompted the family guide and stricter rechecks.
+- [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) by [gary23w](https://github.com/gary23w): a free Python program that writes and sends legal deletion letters to registered data brokers.
 
 This is an independent project. It isn't affiliated with or endorsed by Anthropic, data-brokers-list or any company on the list.
 

@@ -55,7 +55,8 @@ Keep receipts, bills, banks, medical offices, schools, work and government sende
 ## Paper mail
 
 - **Credit card and insurance offers:** https://www.optoutprescreen.com. Details are in `new-york.md`.
-- **Catalogs and other marketing mail:** https://www.dmachoice.org. Check the current fee, if any, before the user registers.
+- **Catalogs:** https://www.catalogchoice.org. Free. A request can take up to 90 days.
+- **Other marketing mail:** https://www.dmachoice.org. It charged $8 online for 10 years when checked, so the user decides and pays. It can take 90 days.
 
 ## Keeping it down
 

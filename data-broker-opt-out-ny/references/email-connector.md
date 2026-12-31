@@ -81,7 +81,7 @@ Do this yourself after each batch, each time the user comes back, and once more 
 
 1. **Search the whole mailbox** for each company in the tracker, and for words such as "opt out", "deletion request" and "confirm your request".
 2. **Search for Google's emails** about "Results about you" and removal requests, and for replies from officials, petitions, Do Not Call and Microsoft, if the user did those steps.
-3. **Search Spam** for the same things. In Gmail, add `in:spam` to the search, because a normal search leaves Spam out. Read only what matches this work. If a real reply is there, use "Not spam" on that one message. Treat links in it with extra care, using "Is it safe to open?" in `confirming-by-email.md`.
+3. **Search Spam** for the same things. Some connectors hide Spam completely. Claude's Gmail connector does: it leaves those messages out, and may only say how many it skipped. So an empty result doesn't mean that Spam is empty. Open the mailbox in the user's Chrome and search there with `in:spam`. Read only what matches this work. If a real reply is there, use "Not spam" on that one message. Treat links in it with extra care, using "Is it safe to open?" in `confirming-by-email.md`.
 4. **Deal with each message first:** open the confirmation link, record the answer, or tell the user what's needed.
 5. **Then tidy it:** add the label or move it to the folder, mark it read, and archive it so it leaves the inbox. Do the same for the emails you sent, where the provider allows it.
 6. **Leave it unread in the inbox** if it still needs the user, and say so in your report.
