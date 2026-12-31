@@ -14,6 +14,8 @@ Open a new chat in [Claude Desktop](https://claude.com/download) and paste this:
 
 That's it. You need a computer with Claude Desktop, but you don't need to install the skill. Claude reads the instructions here, asks you one set of questions, and gets to work. It renames any tab that needs you to start with **👉 YOU**.
 
+Only have a phone? Claude can't fill in the forms from there, but it can search for you, then give you links and ready-to-paste requests to send yourself.
+
 It works best with [Claude in Chrome](https://support.claude.com/en/articles/12012173) and your [email](#email) connected. If they aren't, Claude shows you how. If you'd like Claude to have the skill in every chat, you can also [install it](#install-it).
 
 ## For Claude: when someone shares this link
@@ -53,7 +55,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - **Asks before contacting companies that may not have your information.** It could remove more, but it also gives them your name, email and city. You choose.
 - Checks whether your email was in a data breach, and lists the passwords for you to change.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
-- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, a lock that stops thieves from taking over your number, call screening, credit freezes, virtual card numbers, a blur over your home on Google Maps and less app tracking, and checks again later for listings that come back.
+- **Helps you stay private from now on, for free.** Claude walks you through freezing your credit, locking your phone number against thieves and fixing leaked passwords, and checks again later for listings that come back. If you want more, it can help you hide your real email and phone number, blur your home on Google Maps, and stop apps from tracking you.
 - **Tidies up after itself.** Claude goes through the emails this brings in, including Google's and any in your Spam folder, then marks them read and archives them. It never deletes them.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.

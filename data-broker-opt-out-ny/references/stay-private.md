@@ -1,26 +1,31 @@
 # Staying private from now on
 
-Read this when the user wants to hide their email or phone number, protect their identity, keep checking after the opt-outs are done, or accepts the offer at the end. Checked 2026-12-30.
+Read this when the user wants to hide their email or phone number, protect their identity, keep checking after the opt-outs are done, or accepts the offer at the end. Checked 2026-12-31.
 
 Removing listings deals with what's already out there. This page is about giving out less, and catching what comes back. Everything here is free unless it says otherwise.
 
 ## How to run it
 
-Don't hand over the whole page. Offer these as a short list, let the user pick, then do them one at a time:
+Don't hand over the whole page. Offer the first four, which matter most, and do them one at a time:
 
-1. **Keep checking** for listings that come back
-2. **Forwarding addresses** that hide their real email
-3. **A second phone number** for stores and forms
-4. **Freeze their credit** and get an IRS PIN
-5. **Fix weak and leaked passwords**
-6. **Virtual card numbers** for shopping online
-7. **Hide their home and profiles:** blur the house on Google Maps, and make social profiles harder to find
-8. **Stop apps tracking them**
-9. **Lock their phone number** so nobody can steal it
+1. **Freeze their credit** and get an IRS PIN
+2. **Lock their phone number** so nobody can steal it
+3. **Fix weak and leaked passwords**
+4. **Keep checking** for listings that come back
+
+Then say that there's more if they want it:
+
+- **Forwarding addresses** that hide their real email
+- **A second phone number** for stores and forms
+- **Virtual card numbers** for shopping online
+- **Hide their home and profiles:** blur the house on Google Maps, and make social profiles harder to find
+- **Stop apps tracking them**
+
+If they asked for one of these by name, go straight to it.
 
 Open the right page for each one and explain the next click. The user creates accounts, enters passwords and Social Security numbers, and accepts terms. Record each finished one in the tracker, named "Protect: Name".
 
-If they only have a phone, do these in order: fewer spam calls with `spam-calls-email.md`, then number 9, then number 4, then number 2.
+If they only have a phone, do these in order: fewer spam calls with `spam-calls-email.md`, then the phone number lock, the credit freeze, and forwarding addresses.
 
 ## Keep checking
 
