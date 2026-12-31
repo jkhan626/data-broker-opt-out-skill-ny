@@ -18,6 +18,7 @@ Try a failing step twice at most. Then record the blocker, set the next step and
 | Site wants ID, a photo or a government number | Explain what's asked and why it matters. The user does it themselves or skips it |
 | Certification under penalty of perjury | The user reads it and ticks it |
 | Only mail, phone or fax is offered | Write out what to send or say, and leave it to the user |
+| Form refuses New York | Follow "Testing a site that might refuse" in `new-york.md`. Never choose another state |
 | Form asks for a state of residence | Use the state the user gave. If it comes with a legal certification, the user ticks it |
 | Many people share the name | Ask the user to pick the listing. If they aren't sure, don't remove it |
 | Removes one listing at a time | Search again for other names and spellings, and log how many there were |

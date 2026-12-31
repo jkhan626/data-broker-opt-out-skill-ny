@@ -1,8 +1,27 @@
-# Data broker opt-out skill for Claude Desktop
+# Data broker opt-out skill for New Yorkers
 
-A skill that finds the sites exposing your personal information, then gets it removed. Claude searches for you, writes a removal request for each site, and submits them through Chrome and email. You approve what gets sent.
+A Claude skill that finds the people-search sites showing your address and phone number, and gets you removed where the site allows it. You approve what gets sent. There's nothing to code.
 
-There's nothing to code, and no terminal, Python or API key.
+This is a New York version of [ghostayame/data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill), which did the hard work. Thank you to its authors.
+
+## Quick start
+
+1. Download **[data-broker-opt-out-ny.skill](https://github.com/jkhan626/data-broker-opt-out-skill-ny/releases/latest/download/data-broker-opt-out-ny.skill)**.
+2. Add it to Claude Desktop. See [Install it](#install-it).
+3. Connect [Claude in Chrome](https://support.claude.com/en/articles/12012173), and your email if you'd like Claude to open the confirmation links.
+4. Start a new chat and say: **"I live in New York. Help me remove my personal information from data brokers."**
+
+Claude does most of the work. It renames any tab that needs you to start with **👉 YOU**.
+
+## What's different for New York
+
+New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, three of ten sites accepted the request, and seven refused. This version:
+
+- Starts with sites that accept New Yorkers.
+- Doesn't waste your time on sites known to refuse, or on emails they don't read.
+- Uses Google's free "Results about you" tool to hide the listings that stay up. The page still exists, but it's harder to find.
+- Helps cut down on sales calls and preapproved credit offers. It can't stop scam calls.
+- Never claims that you live in another state.
 
 **Built on [data-brokers-list](https://github.com/cvs0/data-brokers-list) by [cvs0](https://github.com/cvs0) and its [contributors](https://github.com/cvs0/data-brokers-list/graphs/contributors).** Their open list tells this skill which brokers exist and where to opt out. If the skill helps you, please give their project a star.
 
@@ -52,7 +71,7 @@ Many companies take opt-outs by email, and most confirm by email. With a connect
 
 ## Install it
 
-1. Download `data-broker-opt-out.skill` from this repo's Releases page. If there isn't one, download the repo as a ZIP, unzip it, and zip the inner `data-broker-opt-out` folder, the one with `SKILL.md` directly inside.
+1. Download [data-broker-opt-out-ny.skill](https://github.com/jkhan626/data-broker-opt-out-skill-ny/releases/latest/download/data-broker-opt-out-ny.skill).
 2. In Claude Desktop, open **Plugins** in the sidebar.
 3. Select **Add**, then **Upload plugin**, and choose the file.
 4. Check that it's turned on under **Your plugins**.

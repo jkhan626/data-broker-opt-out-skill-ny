@@ -87,6 +87,26 @@ When many companies get the same text, show the text once with every address it 
 
 Say only what really happened.
 
+## Email: their form refused New York
+
+Use this only when the company accepts privacy requests by email. Some reply automatically that they don't. See `new-york.md`.
+
+> **Subject:** Request to remove my personal information
+>
+> Hello,
+>
+> Your opt-out form wouldn't process my request because I live in New York. I understand you may not be required to act, but I'm asking you to voluntarily remove or suppress my listing.
+>
+> Name: [NAME]
+> City and state: [CITY], NY
+> Email: [EMAIL]
+> Listing: [LINK]
+>
+> Please reply when this is done.
+>
+> Thank you,
+> [NAME]
+
 ## Email: they declined
 
 > **Subject:** Re: [THEIR SUBJECT]
