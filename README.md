@@ -44,7 +44,7 @@ If the user shared this link and asked you to do it, start now. They don't need 
 
 ## What's different for New York
 
-New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, twelve sites or site groups were tried: four accepted the request, seven refused, and one couldn't be finished. Accepted doesn't always mean removed. This version:
+New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, thirteen sites or site groups were tried: five accepted the request, seven refused, and one couldn't be finished. Accepted doesn't always mean removed. This version:
 
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
