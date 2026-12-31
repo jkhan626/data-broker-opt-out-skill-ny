@@ -29,7 +29,7 @@ One New York resident's results. "Accepted" means that the request went in, not 
 | Spokeo | Accepted | Needs the listing link and an email. The user does the CAPTCHA. Open the emailed link. The page may not show a success message, so check the listing after the 24-48 hours it gives |
 | Radaris | Accepted | Use https://radaris.com/control-privacy. The "control my info" route leads to a paid service. It takes one profile link at a time, so look for duplicate profiles. It sends an email link to finish |
 | ThatsThem | Accepted | Asks for street address and phone, so get a yes for those first |
-| FastPeopleSearch, CyberBackgroundChecks, SearchPeopleFree, SmartBackgroundChecks, AdvancedBackgroundChecks, PeopleFinders, FamilyTreeNow | Refused | The form rejects New York. All seven also answer emails with an automatic reply saying that they don't take privacy requests by email |
+| FastPeopleSearch, CyberBackgroundChecks, SearchPeopleFree, SmartBackgroundChecks, AdvancedBackgroundChecks, PeopleFinders, FamilyTreeNow | Refused | The form rejects New York. All seven also answer emails with an automatic reply saying that they don't take privacy requests by email. The first five belong to one company, Mississippi Tornado Alley LLC. The separate privacy addresses that it and FamilyTreeNow list in California's data broker registry gave the same automatic reply |
 
 BeenVerified, Whitepages, MyLife, Nuwber, USPhoneBook, ClustrMaps and the PeopleConnect sites (Intelius, TruthFinder, Instant Checkmate) weren't tested. Say so, and try them.
 
