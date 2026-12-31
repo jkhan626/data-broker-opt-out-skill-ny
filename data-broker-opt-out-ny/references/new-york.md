@@ -17,7 +17,7 @@ Tell the user this at the start, in a sentence or two, so refusals don't come as
 1. **Sites that accept New Yorkers.** Do these first. Within each group, use "Order within High" in `prioritizing.md`.
 2. **Google's "Results about you".** Offer to set this up for everyone, early, because the first check takes a few hours. It matters most for listings on sites that refuse.
 3. **Sites not tested yet.** Test one form per company or shared form.
-4. **Sites that refuse.** Log them, and don't spend the user's time there.
+4. **Sites that refuse.** Don't spend the user's time there. If the user is listed on one, log it as **Not applicable**, with "known to refuse New Yorkers, not submitted". Never say that a site refused this user unless they asked it and it said no.
 5. **Bing.** Report listings that a site refused to remove and that Bing still shows.
 6. **Speaking up.** Offer to write to their representatives and find petitions.
 7. **Data breach check, and fewer calls and mail.** Offer these at the end.
@@ -65,12 +65,12 @@ Don't use an appeal, a "right to delete" or a "right to know" form that asks the
 
 This doesn't depend on the user's state. It hides a page from Google Search when it shows their address, phone or email. The page itself stays up, and other search engines may still show it. Say that clearly, and never record it as a removal by the broker.
 
-**Ask once, then do it for them.** If the one-step start already got a yes, use that and don't ask again. Otherwise, say something like: "Is it OK if I set up Google's 'Results about you' for you? I'd enter your name, home address, phone number and email, so that Google can find search results that show them. Then I'd ask Google to remove the people-search ones." Use the details they've already given, and ask only for what's missing. Don't leave this as homework unless they'd rather do it themselves.
+**Ask once, then do it for them.** If the one-step start already got a yes, use that and don't ask again. Otherwise, say something like: "Is it OK if I set up Google's 'Results about you' for you? I'd enter your name, home address, phone number and email, so that Google can find search results that show them. Then I'd ask Google to remove the people-search ones." Use the details they've already given, and ask only for what's missing. If they chose to leave out their address or phone number, leave those blank, don't ask again, and use step 7 below for each listing you found. Don't leave this as homework unless they'd rather do it themselves.
 
 After a yes, in the user's Chrome:
 
 1. Open https://myactivity.google.com/results-about-you. Help: https://support.google.com/websearch/answer/12719076. If it asks for a sign-in, label the tab **👉 YOU: Google (sign in)**, and carry on when they've done it.
-2. Select **Get started**. Enter the name, then the address (pick the matching suggestion), phone number and email. Add past addresses or other numbers if the user gives them.
+2. Select **Get started**. Enter the name and email, plus the address (pick the matching suggestion) and phone number if the user approved them. Add past addresses or other numbers if the user gives them.
 3. On "Protect your ID numbers", select **Skip for now**. Never enter a Social Security, passport or driver's license number.
 4. On "Confirm the details", check every line against what the user gave you. Leave email alerts on, tick the box saying that the info belongs to them, and select **Save**. If anything there isn't theirs, fix it first.
 5. The first check usually takes under 6 hours. Record it in the tracker, and tell the user that you'll finish when they come back or ask you to check.
@@ -88,7 +88,7 @@ Bing has no tool like Google's. Its privacy form for blocking results about a na
 2. Do this only for listings that the site refused to remove or left up. If a site has already removed the page, Bing normally drops it by itself after a while.
 3. Show the user what you'll send, and get one yes for the list. The report gives Microsoft the listing's link and the search that finds it.
 4. Open https://www.microsoft.com/digitalsafety/report-a-concern and select **Continue**. Choose **Bing Search**, and enter the link to the listing. For the concern type, choose **Exposure of Sensitive Personal Information**.
-5. Describe it truthfully: the page shows the user's home address or phone number without their permission. Answer the questions about the site honestly, including that it refused, if it did. Enter the search terms and "United States".
+5. Describe it truthfully: the page shows the user's home address or phone number without their permission. Answer the questions about the site honestly, including that it refused, if it refused this user. Enter the search terms and "United States".
 6. Read the last page before you submit. If it asks for a signature, a legal statement or a CAPTCHA, label the tab **👉 YOU: Bing (finish report)**.
 7. Track each one as "Bing: Site name". Don't report the same listing twice.
 
@@ -123,4 +123,4 @@ When a site refuses, tell the user that New York lawmakers can change this, and 
 
 ## Reporting
 
-Count these separately: confirmed removed, submitted, declined because of New York, hidden from Google, and hidden from Bing. Offer a recheck, because listings can come back. See "Keep checking" in `stay-private.md`.
+Count these separately: confirmed removed, submitted, declined because of New York, not submitted because the site is known to refuse, hidden from Google, and hidden from Bing. Offer a recheck, because listings can come back. See "Keep checking" in `stay-private.md`.

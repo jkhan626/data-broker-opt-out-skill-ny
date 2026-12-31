@@ -2,7 +2,9 @@
 
 Brokers can refuse New Yorkers because the state has no law that stops them. Read this when a site refuses the user, and again before finishing. Checked 2026-12-30.
 
-**Encourage it, and do the work.** Offer this to every New York user, even if no site refused. Say why it matters in a sentence or two, for example: "Seven sites turned you down only because you live in New York. A bill to change that passed the State Senate in 2026 but not the Assembly. Want me to write to your representatives and find petitions you can sign? You'd just approve them." If they say no, drop it.
+**Encourage it, and do the work.** Offer this to every New York user, even if no site refused. Say why it matters in a sentence or two, for example: "Your information is on four sites that are known to turn New Yorkers away. A bill to change that passed the State Senate in 2026 but not the Assembly. Want me to write to your representatives and find petitions you can sign? You'd just approve them." If they say no, drop it.
+
+**Get the facts right.** Use the real numbers from the tracker. Write "refused me" only for a site that the user asked and that said no. For a site that was skipped, write that it lists them and is known to refuse New Yorkers.
 
 It's the user's own voice, so stay with facts, don't tell them who to vote for, and don't pretend to be anyone else.
 
