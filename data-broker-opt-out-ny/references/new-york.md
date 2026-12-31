@@ -18,8 +18,11 @@ Tell the user this at the start, in a sentence or two, so refusals don't come as
 2. **Google's "Results about you".** Offer to set this up for everyone, early, because the first check takes a few hours. It matters most for listings on sites that refuse.
 3. **Sites not tested yet.** Test one form per company or shared form.
 4. **Sites that refuse.** Log them, and don't spend the user's time there.
-5. **Speaking up.** Offer to write to their representatives and find petitions.
-6. **Fewer calls and mail.** Offer this at the end.
+5. **Bing.** Report listings that a site refused to remove and that Bing still shows.
+6. **Speaking up.** Offer to write to their representatives and find petitions.
+7. **Data breach check, and fewer calls and mail.** Offer these at the end.
+
+Companies that aren't known to have the user's information are optional everywhere, and there's more reason to be careful in New York. See "Ask before going past High" in `prioritizing.md`.
 
 ## What sites did
 
@@ -59,9 +62,23 @@ After a yes, in the user's Chrome:
 5. The first check usually takes under 6 hours. Record it in the tracker, and tell the user that you'll finish when they come back or ask you to check.
 6. When results are ready, open the same page and choose **Request to remove** for each people-search result. The yes in the first step covers those. Ask before removing anything else, such as a work page, a news story or the user's own site.
 7. For a listing that isn't shown there, search Google for the name and city, open the three-dot menu beside the result, and choose **Remove result**.
-8. Google emails its decision. Track these in their own rows, named "Google: Site name".
+8. Google emails when it finds new results and when it decides on a request. Search the mailbox for these each time you check for replies: mail from google.com that mentions "Results about you" or a removal request. Read each one, and confirm it on the page above by going there directly, because scammers copy Google's emails. Track decisions in their own rows, named "Google: Site name", then mark the emails read and archive them.
 
 If a broker did remove a listing but Google still shows it, use https://search.google.com/search-console/remove-outdated-content.
+
+## Bing
+
+Bing has no tool like Google's. Its privacy form for blocking results about a name is only for people in Europe, so never use it for a New Yorker. What's open to everyone is Microsoft's general report form, and Microsoft says that it removes results only in a narrow set of circumstances: https://support.microsoft.com/en-us/bing/how-to-report-a-concern-or-contact-bing. Tell the user that this is worth one try and may well be turned down. Nobody has tested it for this skill yet.
+
+1. Search https://www.bing.com for the user's name and city, and with their phone number if they've approved using it. List the people-search results that are really theirs. If there are none, record that and stop.
+2. Do this only for listings that the site refused to remove or left up. If a site has already removed the page, Bing normally drops it by itself after a while.
+3. Show the user what you'll send, and get one yes for the list. The report gives Microsoft the listing's link and the search that finds it.
+4. Open https://www.microsoft.com/digitalsafety/report-a-concern and select **Continue**. Choose **Bing Search**, and enter the link to the listing. For the concern type, choose **Exposure of Sensitive Personal Information**.
+5. Describe it truthfully: the page shows the user's home address or phone number without their permission. Answer the questions about the site honestly, including that it refused, if it did. Enter the search terms and "United States".
+6. Read the last page before you submit. If it asks for a signature, a legal statement or a CAPTCHA, label the tab **👉 YOU: Bing (finish report)**.
+7. Track each one as "Bing: Site name". Don't report the same listing twice.
+
+The page itself stays up either way. Never record this as a removal by the broker.
 
 ## Fewer calls and mail
 
@@ -81,4 +98,4 @@ When a site refuses, tell the user that New York lawmakers can change this, and 
 
 ## Reporting
 
-Count these separately: confirmed removed, submitted, declined because of New York, and hidden from Google. Offer a recheck in about three months, because listings can come back.
+Count these separately: confirmed removed, submitted, declined because of New York, hidden from Google, and hidden from Bing. Offer a recheck in about three months, because listings can come back.

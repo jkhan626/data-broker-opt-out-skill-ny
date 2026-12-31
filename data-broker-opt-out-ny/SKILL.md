@@ -1,6 +1,6 @@
 ---
 name: data-broker-opt-out-ny
-description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, contact New York lawmakers or sign petitions about data brokers and privacy, or continue removals they already started, even if they don't say "data broker".
+description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, check whether their email was in a data breach, contact New York lawmakers or sign petitions about data brokers and privacy, or continue removals they already started, even if they don't say "data broker".
 ---
 
 # Data broker opt-out for New York
@@ -19,7 +19,7 @@ The work has five steps. A user may start at the beginning, or ask for any step 
 
 **New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. Early on, ask whether you can set up Google's "Results about you" for them, and do it once they say yes. If they live in another state, use the standard steps.
 
-If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. They don't need the steps above.
+If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. If they only want to know whether their email was in a data breach, go straight to `references/breach-check.md`. They don't need the steps above.
 
 If they ask for a later step first, do the earlier ones they need, briefly. Don't make them start over.
 
@@ -78,19 +78,23 @@ Mark every site that visibly has the user's information **High**. Being well kno
 
 List the sites you couldn't check separately, with the reason for each, so the report doesn't look more complete than it is.
 
-### Pass B: the category they picked
+### Pass B: the category they picked (optional)
+
+These are companies that **aren't known to have the user's information**. Before you load the list, explain the choice in `references/prioritizing.md` under "Ask before going past High", and ask whether they want this pass. If they say no or don't answer, skip it and go to step 2 with the High sites only.
+
+If they say yes:
 
 1. Load the current list for that category, using `references/loading-the-list.md`. Do this every time; don't work from memory or an old copy.
 2. Take out the sites already marked High and the ones a High opt-out covers.
 3. Rank the rest with `references/prioritizing.md`: **Medium** for the biggest and most visible sites, where removal matters most, then **Low** for everything else.
 
-Show the full order: every High site, then the Medium sites, then a count of the Low ones. Save it in a tracker, using `references/tracker.md`. Then offer step 2.
+Show the full order: every High site, then, if they chose pass B, the Medium sites and a count of the Low ones. Save it in a tracker, using `references/tracker.md`. Then offer step 2.
 
 ## Step 2. Write the requests
 
 Read `references/removal-requests.md`. Ask for the email address to use on requests, if you don't have it. Suggest a plain address, because some forms reject ones with a plus sign.
 
-Work in priority order: High, then Medium, then Low. Write the High requests first, and the others a batch at a time as you reach them, because there can be hundreds. For each site, open its opt-out page and work out what it needs today:
+Work in priority order: High, then Medium and Low if the user chose them. Write the High requests first, and the others a batch at a time as you reach them, because there can be hundreds. For each site, open its opt-out page and work out what it needs today:
 
 - **Form:** the link, and the exact value for each field
 - **Email:** the address, subject and full text
@@ -116,7 +120,7 @@ If Chrome isn't possible, for example because their plan doesn't include it or t
 
 Read `references/email-connector.md`. Use the email connector to send the requests and read the replies, whichever provider the user has. Help them connect one if there isn't one yet: https://claude.com/docs/connectors/getting-started
 
-Before the first email goes out, offer to keep all of this in its own label or folder, so replies don't fill the main inbox.
+Before the first form or email goes out, ask once whether you can keep the inbox tidy: read the emails this work brings in, including Google's and any that land in Spam, put them in their own label or folder, then mark them read and archive them once they're dealt with.
 
 ### If something can't be connected
 
@@ -127,10 +131,10 @@ The requests from step 2 are still ready to copy and send. Go through them toget
 Work through the whole list in this order, in batches of about 10:
 
 1. **High:** sites that provably have the user's information.
-2. **Medium:** the biggest and most visible sites in the chosen category.
-3. **Low:** the rest of the category.
+2. **Medium, only if the user chose pass B:** the biggest and most visible sites in the chosen category.
+3. **Low, only if the user chose pass B:** the rest of the category.
 
-Go straight from one level to the next. When a level is finished, say so and start the next one; don't wait to be told. The user can stop at any time. Show each batch's requests as you start it, and don't wait for a reply unless something in it needs a yes.
+Within what the user chose, go straight from one level to the next. When a level is finished, say so and start the next one; don't wait to be told. The user can stop at any time. Show each batch's requests as you start it, and don't wait for a reply unless something in it needs a yes.
 
 If a site has a search, look for the user there before submitting. If they're listed, change it to High and do it next.
 
@@ -169,7 +173,8 @@ Submitting the form is often only half of it. Read `references/confirming-by-ema
 2. After each form, check the **whole mailbox**, not only the opt-out folder. These emails often arrive within a minute or two, and some links last only 10 to 30 minutes.
 3. Check that the email matches a request in the tracker. Then open the link or enter the code.
 4. Finish whatever the page asks for next, until it says the request was received or completed.
-5. Check for a second email with the result, record it, and file the emails.
+5. Check for a second email with the result, record it, then mark the emails read and archive them, as described in `references/email-connector.md`.
+6. If an email you expect isn't there, look in **Spam** too.
 
 Never move on to a new batch, or stop for the day, with a confirmation email unopened.
 
@@ -193,11 +198,13 @@ Offer this to every New York user. Bring it up in the first report that includes
 
 ## Resuming
 
-Open the user's tracker and work from it alone. If its layout is different from this skill's, follow "Using a tracker the user already has" in `references/tracker.md` before you write to it. Before anything else, search the whole mailbox for new replies and unopened confirmation emails, and finish those. Request a new link if one has expired. Load the current list again, add new entries, and continue with the highest priority item that's still open.
+Open the user's tracker and work from it alone. If its layout is different from this skill's, follow "Using a tracker the user already has" in `references/tracker.md` before you write to it. Before anything else, search the whole mailbox and the Spam folder for new replies, Google's decisions and unopened confirmation emails, finish those, then tidy them up with "Go through the mail" in `references/email-connector.md`. Request a new link if one has expired. Load the current list again, add new entries, and continue with the highest priority item that's still open.
 
 ## Finishing
 
-For New York residents, make sure step 5 was offered. Make sure you offered to set up Google's "Results about you" for them, and requested removal of every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
+For New York residents, make sure step 5 was offered. Make sure you offered to set up Google's "Results about you" for them, and requested removal of every listing that's still up, and offered to report what's still showing in Bing. Then offer two more things: a data breach check with `references/breach-check.md`, and fewer spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
+
+Do a last pass with "Go through the mail" in `references/email-connector.md`, so nothing from this work is left unread in the inbox.
 
 Search the High priority sites again to see whether the listings are gone, once the time each site gave has passed. Give the totals by status and what's still waiting.
 

@@ -40,13 +40,15 @@ A useful sentence for a real company: "Put me on your do-not-call list." The sel
 
 ## Email
 
-With an email connector, Claude can do most of this.
+With an email connector, Claude can do most of this. Offer to do it; don't leave it as homework.
 
 1. Search the last few months for marketing email. Count by sender, and show the top 20 or so as a list: sender, how many, and a suggestion to keep or stop. Don't open or summarize personal mail.
 2. The user picks. One yes covers the list they approved, and nothing else.
 3. **Real companies they recognize:** unsubscribe. In Gmail on a computer, More > Manage subscriptions lists them in one place: https://support.google.com/mail/answer/15621070. It can take a few days. Prefer the mail provider's own unsubscribe button to a link inside the message. Do one sender at a time, and check that the box names the right sender before you confirm. Some senders only allow it on their own website: open it from Gmail's button, and never enter a password there.
-4. **Senders they don't recognize:** never click unsubscribe, because it can confirm that the address is in use or lead to a scam page. Report it as spam instead.
-5. Offer to archive the old messages from those senders. Never delete them unless the user asks, and don't create filters or rules without a yes.
+4. **If a sender's unsubscribe page is broken,** or mail keeps coming a week later, offer to block that sender. In Gmail: open one of its messages, then More > Block. Check that the box shows the right address. Future mail from it goes to Spam. A yes covers only the senders it names.
+5. **Senders they don't recognize:** never click unsubscribe, because it can confirm that the address is in use or lead to a scam page. Report it as spam instead.
+6. **Go through the Spam folder,** if the user says it's OK. Look at senders and subjects only, and don't open links or load attachments. Point out anything that looks real, such as a bill, an appointment or a reply to an opt-out, and move it out only after a yes. Leave the rest: the mail provider deletes it by itself, and in Gmail that takes about 30 days.
+7. **Clear the backlog:** offer to mark the old messages from the stopped senders as read and archive them. Say how many there are first. Never delete them unless the user asks, and don't create filters or rules without a yes.
 
 Keep receipts, bills, banks, medical offices, schools, work and government senders off the "stop" list unless the user names them.
 

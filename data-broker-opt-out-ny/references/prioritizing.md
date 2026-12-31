@@ -1,6 +1,6 @@
 # Setting priorities
 
-Sites that provably have the user's information come first. After that, work through the chosen category, with the biggest and most visible sites ahead of the rest.
+Sites that provably have the user's information come first. The rest of the chosen category is optional. If the user wants it, the biggest and most visible sites go ahead of the others.
 
 | Priority | Which sites | Where they come from |
 | --- | --- | --- |
@@ -11,7 +11,20 @@ Sites that provably have the user's information come first. After that, work thr
 
 **High needs proof.** You saw the listing, or the user confirmed it. A well-known site isn't High because it's well known, and a possible match isn't High until the user confirms it.
 
-Work in the order High, Medium, Low. Don't start a level until everything in the one before it is submitted or waiting on the user.
+## Ask before going past High
+
+Medium and Low cover companies that aren't known to have the user's information. Many can't be searched, so there's no way to check first. Explain both sides in a few plain sentences, then let the user choose:
+
+- **For:** some of these companies probably do hold a record, and a request is the only way to find out. The author of the original skill says that most of the confirmations he got came from brokers that can't be searched.
+- **Against:** each request gives a company the user's name, email, city and state, which it may not have had. Most have no legal duty to delete a New Yorker's data, so they can refuse and still have the request.
+
+Ask something like: "I've finished the sites that show your information. Do you want me to also contact companies that might have it? It could remove more, but it gives them your name, email and city." Offer three answers: **no**, **only the biggest ones** (Medium), or **all of them** (Medium and Low).
+
+Don't push. If they don't answer, the answer is no. Record the choice in the tracker, and don't ask again unless they bring it up. Sites that are found to have the user's information later are High, whatever they chose.
+
+## Order
+
+Work in the order High, Medium, Low, leaving out the levels the user didn't choose. Don't start a level until everything in the one before it is submitted or waiting on the user.
 
 ## Order within High
 
@@ -54,6 +67,6 @@ If you use a page reader, ask for the name of every broker in that table. The na
 
 ## Show the order
 
-Show High and Medium in full, with a short reason for each, and give a count for Low. Let the user move anything up.
+Show High in full, with a short reason for each. If the user chose to go further, show Medium in full too, and give a count for Low. Let the user move anything up.
 
 Change a site to High as soon as a search shows the user there. Drop it to None if it turns out to have no record.

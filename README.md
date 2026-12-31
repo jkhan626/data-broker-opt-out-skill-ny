@@ -20,7 +20,11 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
 - Sets up Google's free "Results about you" tool for you, once you say it's OK, to hide the listings that stay up. The page still exists, but it's harder to find.
+- Tries Bing too. Bing has no tool like Google's for New Yorkers, only a report form that often doesn't lead to removal, so Claude tells you that before you decide.
+- **Asks before contacting companies that may not have your information.** It could remove more, but it also gives them your name, email and city. You choose.
+- Checks whether your email was in a data breach, and lists the passwords for you to change.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
+- **Tidies up after itself.** Claude goes through the emails this brings in, including Google's and any in your Spam folder, then marks them read and archives them. It never deletes them.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.
 
@@ -40,10 +44,10 @@ You see every email before it goes out, and you press the button on each petitio
 
 To begin, Claude asks for your **full name**, your **city and state**, and which **category** to work through: People search, Background checks, Marketing, Credit and financial, Public records, or Other.
 
-1. **Find.** Claude searches the web and the major people-search sites, and lists each one that shows your information: what it shows, and the exact opt-out link. It looks each site up across every category in the broker list to find that link, and checks the site itself if there's no entry. Sites that visibly have your data are marked **High priority**. Claude then ranks the category you picked: the biggest and most visible sites are **Medium**, and the rest are **Low**.
+1. **Find.** Claude searches the web and the major people-search sites, and lists each one that shows your information: what it shows, and the exact opt-out link. It looks each site up across every category in the broker list to find that link, and checks the site itself if there's no entry. Sites that visibly have your data are marked **High priority**. Then you choose whether to go further. If you do, Claude ranks the rest of the category you picked: the biggest and most visible sites are **Medium**, and the others are **Low**. These companies aren't known to have your information.
 2. **Write.** You get a ready-to-send request for each site, in the format it needs: a form, an email, or a link to visit and confirm.
 3. **Connect.** Claude helps you connect Chrome and your email, if they aren't connected yet.
-4. **Submit.** Claude works from High to Medium to Low, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
+4. **Submit.** Claude starts with the High sites, goes on to Medium and Low only if you chose them, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
 5. **Speak up.** Claude offers to contact your representatives and find petitions, so that New York gets a law like other states have.
 
 The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers) every time.
@@ -77,7 +81,7 @@ Many companies take opt-outs by email, and most confirm by email. With a connect
 | Outlook or Microsoft 365 | [Microsoft 365](https://claude.com/docs/connectors/microsoft/365) | Work and school accounts need an administrator's approval. Personal Outlook.com and Hotmail accounts may only be offered on individual plans |
 | Another provider | Search the connector directory | Examples are Fastmail and Titan Email. What each can do varies |
 
-**Your inbox stays clear.** Claude offers to keep everything in one label or folder called "Data Broker Opt-Outs". If your connector can create a filter or rule, new replies go there automatically. If not, Claude sorts them after each batch. It never deletes your mail.
+**Your inbox stays clear.** Claude offers to keep everything in one label or folder called "Data Broker Opt-Outs". If your connector can create a filter or rule, new replies go there automatically. If not, Claude sorts them after each batch. With your OK, it also checks Spam for replies that went there by mistake, and marks each email read and archives it once it's dealt with. Anything that still needs you stays unread. It never deletes your mail.
 
 **You stay in control.** Depending on your settings, Claude may ask you to approve each email in the app as well.
 
@@ -110,6 +114,10 @@ If you mainly want less spam:
 
 > I live in New York. Help me cut down on spam calls, texts and emails.
 
+To check for data breaches:
+
+> Check whether my email was in a data breach, and tell me which passwords to change.
+
 Later, to carry on:
 
 > Continue my data broker opt-outs. Here's my tracker.
@@ -120,6 +128,8 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 
 - The skill contains no personal information and sends nothing to its authors.
 - Your details go to Claude, and to each company you approve a request to. A company needs something to match your record, so the skill uses your name, email, city and state, and asks before giving more.
+- Contacting companies that may not have your information is optional, because each request gives them your name, email, city and state.
+- The breach check sends your email address to [Have I Been Pwned](https://haveibeenpwned.com), after you say it's OK. Claude never asks for your passwords.
 - Your city and state are used to pick out the right listings and match records.
 - Searching for yourself puts your name and city into search engines and the sites being checked.
 - The tracker stays in your own account unless you share it.
@@ -139,6 +149,8 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 - **Its sources:** the list credits other datasets, which keep their own terms. See its [NOTICE](https://github.com/cvs0/data-brokers-list/blob/main/NOTICE).
 - **How it's used here:** the skill reads the list live. This repo doesn't include a copy.
 - **To add or fix a broker:** contribute to that project, so everyone who uses the list benefits.
+
+**Another tool worth knowing:** [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) by [gary23w](https://github.com/gary23w) is a free Python program that writes and sends legal deletion letters to registered data brokers. We looked at it while working on this version. This skill doesn't include its code or text.
 
 This is an independent project. It isn't affiliated with or endorsed by Anthropic, data-brokers-list or any company on the list.
 

@@ -26,6 +26,8 @@ Connectors differ, and an administrator can turn actions off. Look at the action
 | Send mail | Create drafts for the user to send. If you can't do that either, give the text to paste |
 | Create a label or folder | Ask the user to create it, and tell them the name |
 | Label or move messages | Ask the user to select and move them |
+| Mark messages read and archive them | Do it in the mailbox's website through Chrome, or ask the user |
+| See the Spam folder | Open Spam in the mailbox's website through Chrome, or ask the user to look |
 | Create a filter or rule | Sort the mail yourself after each batch, and offer the steps for making a rule |
 
 Tell the user in one line what you'll handle and what's left to them.
@@ -46,7 +48,7 @@ The app may ask the user to approve each email, depending on their settings. Tha
 
 ## Keep it out of the main inbox
 
-Ask once, before the first email goes out: "Can I keep all of this in its own folder, so replies don't fill your inbox?" If they agree, set it up before you send.
+Ask once, before the first form or email goes out: "Can I keep your inbox tidy while I do this? I'd read the emails this brings in, including Google's and any that land in Spam, put them in their own folder, then mark them read and archive them once they're dealt with. I won't delete anything." If they agree, set it up before you send. That yes covers mail about this work only, for as long as the work goes on.
 
 ### 1. Make one place for it
 
@@ -73,13 +75,18 @@ Avoid matching common words such as "privacy", "request" or "verify". They'd hid
 
 Check that it works with the next reply that arrives.
 
-### 3. Sort the rest yourself
+### 3. Go through the mail
 
-Some mail won't match the rule, such as confirmations sent from a different address. After each batch, and each time the user comes back:
+Do this yourself after each batch, each time the user comes back, and once more before you finish. Some mail won't match the rule, such as confirmations sent from a different address.
 
-1. Search recent mail for each company in the tracker, and for words such as "opt out", "deletion request" and "confirm your request".
-2. Open a message if you can't tell what it is. Move it only if it belongs to a company in the tracker.
-3. Move the emails you sent and their replies together, where the provider allows it.
+1. **Search the whole mailbox** for each company in the tracker, and for words such as "opt out", "deletion request" and "confirm your request".
+2. **Search for Google's emails** about "Results about you" and removal requests, and for replies from officials, petitions, Do Not Call and Microsoft, if the user did those steps.
+3. **Search Spam** for the same things. In Gmail, add `in:spam` to the search, because a normal search leaves Spam out. Read only what matches this work. If a real reply is there, use "Not spam" on that one message. Treat links in it with extra care, using "Is it safe to open?" in `confirming-by-email.md`.
+4. **Deal with each message first:** open the confirmation link, record the answer, or tell the user what's needed.
+5. **Then tidy it:** add the label or move it to the folder, mark it read, and archive it so it leaves the inbox. Do the same for the emails you sent, where the provider allows it.
+6. **Leave it unread in the inbox** if it still needs the user, and say so in your report.
+
+Open a message if you can't tell what it is. Touch it only if it belongs to this work. Never delete anything. Tell the user how many messages you filed, and how many you found in Spam.
 
 If you aren't sure that a message is part of this, leave it where it is.
 
@@ -89,7 +96,7 @@ Out of the inbox can mean out of mind, so you have to be the reminder:
 
 - Check the whole mailbox after every form and every batch, as described in `confirming-by-email.md`. Confirmation links can expire within minutes.
 - Tell the user about anything that needs them, with the company's name and what to do.
-- Spam may be hidden from you. If an expected email is missing, ask the user to look there.
+- If an expected email is missing, check Spam. If you can't see that folder, ask the user to look there.
 
 ### 5. When it's finished
 
