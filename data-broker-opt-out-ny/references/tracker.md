@@ -63,4 +63,4 @@ It may have different columns, statuses or formulas. Work with its layout instea
 
 Update after every batch, and before stopping for any reason. Then read the changed rows back. Check that the values are right, that formulas are still there, and that no other row changed. If you overwrote something, restore it and tell the user.
 
-Sort it by priority, High first. Add a short summary at the top: totals by status, and the date the list was last loaded.
+Sort it by priority, High first. Add a short summary at the top: totals by status, the date the list was last loaded, and what the user said yes to, what they left out, and when. Put approvals there without personal details, such as "Yes to forms, email codes, Google and inbox tidying. No to other companies". In a tracker the user already had, put this in its notes, if it has any.

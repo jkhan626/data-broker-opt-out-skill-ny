@@ -61,7 +61,7 @@ Keep receipts, bills, banks, medical offices, schools, work and government sende
 ## Keeping it down
 
 - Leave the phone number off forms where it's optional.
-- Use a separate email address for stores and sign-ups.
-- Recheck data broker listings every few months, since they expose phone numbers and email addresses.
+- Use a forwarding email address and a second phone number for stores and sign-ups. Both can be free: see `stay-private.md`.
+- Recheck data broker listings after 30 days, then every 60 to 90, since they expose phone numbers and email addresses.
 
 Record what was done in the tracker, one row each, named "Calls", "Texts", "Email" and "Mail".

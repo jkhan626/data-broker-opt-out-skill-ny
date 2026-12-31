@@ -1,6 +1,6 @@
 ---
 name: data-broker-opt-out-ny
-description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, check whether their email was in a data breach, contact New York lawmakers or sign petitions about data brokers and privacy, or continue removals they already started, even if they don't say "data broker".
+description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, check whether their email was in a data breach, contact New York lawmakers or sign petitions about data brokers and privacy, hide their email or phone number, freeze their credit, keep checking for listings that come back, or continue removals they already started, even if they don't say "data broker".
 ---
 
 # Data broker opt-out for New York
@@ -19,7 +19,7 @@ The work has five steps. A user may start at the beginning, or ask for any step 
 
 **New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. Early on, ask whether you can set up Google's "Results about you" for them, and do it once they say yes. If they live in another state, use the standard steps.
 
-If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. If they only want to know whether their email was in a data breach, go straight to `references/breach-check.md`. They don't need the steps above.
+If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. If they only want to know whether their email was in a data breach, go straight to `references/breach-check.md`. If they want to hide their email or phone number, or protect their identity from now on, use `references/stay-private.md`. They don't need the steps above.
 
 If they're helping a parent, partner, child or friend, read `references/family.md` first.
 
@@ -55,16 +55,16 @@ Check first whether Chrome and email are connected. Then send one message like t
 >
 > - **Send opt-out forms** to people-search sites that are showing your information. They get your name, email, city, state and the link to your listing, and nothing more
 > - **Finish the requests:** open the confirmation links and enter the codes those sites email you
-> - **Set up Google's free "Results about you"** and ask Google to hide the people-search results it finds
+> - **Set up Google's free "Results about you"** and ask Google to hide the people-search results it finds. This includes ticking its box that says the details are yours
 > - **Keep your inbox tidy:** check your inbox and Spam for emails from this work, put them in their own folder with a filter, then mark them read and archive them. I never delete any
 >
-> Say yes to all, or tell me what to leave out. I'll come back to you for CAPTCHAs, legal checkboxes, and anything else that needs you.
+> Say yes to all, or tell me what to leave out. You don't need to watch. I'll come back to you for "I'm not a robot" checks, legal checkboxes, and anything else that needs you, all in one go where I can.
 >
 > If you live in New York, some sites will refuse, because the state has no law that makes them say yes. Google can still hide many of those pages.
 
-Add one line with the setup link if Chrome or email isn't connected.
+If Chrome or email isn't connected, add the setup link, and say that Chrome needs a computer and a paid Claude plan. If they can't use it, promise only what will work: you'll search, then give them each link and a ready-to-paste request, one at a time. Leave out number 4 and the parts you can't do.
 
-**What a yes covers:** exactly those four things, for this user, on sites that list them. It replaces the separate questions elsewhere in this skill about forms, confirmation links and codes, "Results about you", inbox tidying and the email filter, so don't ask those again. Leave out whatever they leave out. If they skip number 4, set up Google with only the name and email.
+**What a yes covers:** exactly those four things, for this user, on sites that list them. It replaces the separate questions elsewhere in this skill about forms, confirmation links and codes, "Results about you", inbox tidying and the email filter, so don't ask those again. Leave out whatever they leave out. Save the answer at the top of the tracker, so a later chat doesn't ask again. If they skip number 4, set up Google with only the name and email.
 
 **What still needs its own yes:** any email you send, any detail beyond those, giving their address or phone number to anyone but Google, a listing that might be someone else, companies that aren't known to have their information, a breach check, and contacting officials.
 
@@ -74,7 +74,8 @@ Add one line with the setup link if Chrome or email isn't connected.
 - Don't stop between steps to ask whether to continue. Find, write, submit and confirm in one run.
 - Give a short update after each batch, not a long report.
 - Save questions and human checks, and bring them together in one go.
-- At the end, make one list of offers: other companies, spam calls and email, a breach check, and contacting lawmakers.
+- Do sites with a short time limit or a phone call, such as PeopleConnect and Whitepages, last, when the user is there.
+- Save every offer for one list at the end, including step 5: reports to Bing, other companies, spam calls and email, a breach check, staying private from now on, and contacting lawmakers.
 
 If they don't live in New York, say that this version is made for New York, and carry on with the standard steps.
 
@@ -238,18 +239,18 @@ Keep "sent" and "confirmed" separate. Saying a request is done when the company 
 
 For New York residents, read `references/speak-up.md`. Sites can refuse New Yorkers because the state has no law against it, and the people using this skill are the ones who can ask for one.
 
-Offer this to every New York user. Bring it up in the first report that includes a refusal, and again before you finish if they haven't answered. Encourage them, then do the work: find their officials, write and send the emails they approve, find real petitions and fill them in, and draft complaints. It's always their choice. If they say no, don't ask again.
+Offer this to every New York user. Bring it up in the first report that includes a refusal, and again before you finish if they haven't answered. In a one-step start, offer it once, in the list at the end. Encourage them, then do the work: find their officials, write and send the emails they approve, find real petitions and fill them in, and draft complaints. It's always their choice. If they say no, don't ask again.
 
 ## Resuming
 
-Open the user's tracker and work from it alone. If its layout is different from this skill's, follow "Using a tracker the user already has" in `references/tracker.md` before you write to it. Before anything else, search the whole mailbox and the Spam folder for new replies, Google's decisions and unopened confirmation emails, finish those, then tidy them up with "Go through the mail" in `references/email-connector.md`. Request a new link if one has expired. Load the current list again, add new entries, and continue with the highest priority item that's still open.
+Open the user's tracker and work from it alone. If its layout is different from this skill's, follow "Using a tracker the user already has" in `references/tracker.md` before you write to it. Before anything else, search the whole mailbox and the Spam folder for new replies, Google's decisions and unopened confirmation emails, finish those, then tidy them up with "Go through the mail" in `references/email-connector.md`. Request a new link if one has expired. If it's been 30 days or more, follow "Keep checking" in `references/stay-private.md`, including for listings marked Confirmed. Load the current list again if you need an opt-out link, but add new companies from it only if the tracker says that the user chose pass B. Then continue with the highest priority item that's still open.
 
 ## Finishing
 
-For New York residents, make sure step 5 was offered. Make sure you offered to set up Google's "Results about you" for them, and requested removal of every listing that's still up, and offered to report what's still showing in Bing. Then offer two more things: a data breach check with `references/breach-check.md`, and fewer spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
+For New York residents, make sure step 5 was offered. Make sure you offered to set up Google's "Results about you" for them, and requested removal of every listing that's still up, and offered to report what's still showing in Bing. Then offer three more things: a data breach check with `references/breach-check.md`, fewer spam calls, texts, emails and junk mail with `references/spam-calls-email.md`, and staying private from now on with `references/stay-private.md`.
 
 Do a last pass with "Go through the mail" in `references/email-connector.md`, so nothing from this work is left unread in the inbox.
 
 Open each saved listing link again once the time that site gave has passed, and search the site too. Count a listing as gone only when the page says there's no such record, or the user's details are no longer on it. A site that's blocked, slow or showing an error doesn't prove anything. A company's email saying it's done doesn't either, so look. Give the totals by status and what's still waiting.
 
-Mention that results vary, that data can reappear when a broker collects it again, and that a recheck about every 90 days helps. If the app offers scheduled tasks, offer to set one up. This isn't legal advice, and a company may decline a request. Then offer the next category.
+Mention that results vary, that data can reappear when a broker collects it again, and that rechecking helps: after 30 days, then every 60 to 90. If the app offers scheduled tasks, offer to set one up, using "Keep checking" in `references/stay-private.md`. This isn't legal advice, and a company may decline a request. Then offer the next category.

@@ -37,4 +37,4 @@ If the user mentions a relative who has died, be kind and keep it short. Ordinar
 
 ## Older relatives
 
-Go slowly, one step at a time. The most useful things are usually fewer scam calls (`spam-calls-email.md`), the listings that show a phone number, and a credit freeze. Remind them that no real company or agency will call to ask for a password, a code or gift cards.
+Go slowly, one step at a time. The most useful things are usually fewer scam calls (`spam-calls-email.md`), the listings that show a phone number, and a credit freeze (`stay-private.md`). Remind them that no real company or agency will call to ask for a password, a code or gift cards.

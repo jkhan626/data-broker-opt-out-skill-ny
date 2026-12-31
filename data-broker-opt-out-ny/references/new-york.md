@@ -33,17 +33,18 @@ One New York resident's results. "Accepted" means that the request went in, not 
 | Spokeo | Accepted | Needs the listing link and an email. The user does the CAPTCHA. Open the emailed link. The page may not show a success message, so check the listing after the 24-48 hours it gives |
 | Radaris | Accepted | Use https://radaris.com/control-privacy. The "control my info" route leads to a paid service. It takes one profile link at a time, so look for duplicate profiles. It sends an email link to finish, which can take hours to arrive. That page has a human check and a Confirm button. After it, a page about Radaris and a survey appear: select **Next**, and skip the survey |
 | ThatsThem | Accepted | Asks for street address and phone, so get a yes for those first |
+| PeopleConnect (Intelius, TruthFinder, Instant Checkmate, US Search) | Accepted | Use https://suppression.peopleconnect.us, **while the user is there**. First settle the birth date, and check that they can get a code at a phone or email on the listing. The user accepts the terms. It emails a link that lasts 15 minutes, then **requires a birth date**, which can't be changed later, so the user enters it, or gives you a yes for it. Pick the right record, and prove it with a code to a phone or email listed there. **It isn't finished at "Verified":** select **Continue**, change "Displayed" to **Suppressed**, select **Save**, and check that the page now says "suppressed". It hides name searches only, so phone and address searches may still show them |
+| Whitepages | Not finished | Use https://www.whitepages.com/suppression-requests. Get a yes for the phone number first. The form didn't refuse New York, but the phone call it needs never arrived, even with call screening off. See the call steps below |
 | FastPeopleSearch, CyberBackgroundChecks, SearchPeopleFree, SmartBackgroundChecks, AdvancedBackgroundChecks, PeopleFinders, FamilyTreeNow | Refused | The form rejects New York. All seven also answer emails with an automatic reply saying that they don't take privacy requests by email. The first five belong to one company, Mississippi Tornado Alley LLC. The separate privacy addresses that it and FamilyTreeNow list in California's data broker registry gave the same automatic reply |
 
-BeenVerified, Whitepages, MyLife, Nuwber, USPhoneBook, ClustrMaps and the PeopleConnect sites (Intelius, TruthFinder, Instant Checkmate) weren't tested. Say so, and try them.
+BeenVerified, MyLife, Nuwber, USPhoneBook and ClustrMaps weren't tested. Say so, and try them.
 
 **A second source agrees about refusals.** The [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), kept by the journalist Yael Grauer, dropped FastPeopleSearch, FamilyTreeNow, USPhoneBook, CyberBackgroundChecks and TruePeopleSearch.com in December 2026, because they don't remove addresses for people in states without a privacy law. So expect USPhoneBook and TruePeopleSearch to refuse too. Try each once, and only if the user is listed there.
 
 Things that trip people up:
 
-- **Whitepages** calls the user with a code. If they screen or silence unknown callers, they need to turn that off for the call, then turn it back on. The user does this one.
+- **Whitepages calls the user, and the code is on the web page.** A robot calls and asks for the four-digit code on the screen. A robot can't get past call screening, so **before** the call, the user turns off "Ask Reason for Calling", "Silence", Do Not Disturb and any spam-blocking app, then turns them back on afterwards. Only start the call when they say they're holding the phone. If it doesn't ring, select **I didn't receive a call. Please call again**. Try that once. If it still doesn't ring, check the phone's blocked and recent calls and the carrier's spam app, then stop asking for calls and use "I need to edit or remove a listing" at https://support.whitepages.com/hc/en-us/requests/new, after the user approves the message. It accepts a request there, but we don't know yet whether that gets a listing removed.
 - **BeenVerified** may accept only one opt-out for each email address.
-- **PeopleConnect** covers Intelius, TruthFinder, Instant Checkmate, US Search and more with one request.
 - **Opting out is free.** Ignore offers of a report, a $1 trial, a membership or paid protection on the way through.
 
 ## Testing a site that might refuse
@@ -97,7 +98,7 @@ These are free, and open to residents of any state. The user does the steps that
 | --- | --- | --- |
 | Sales calls | https://www.donotcall.gov or 1-888-382-1222 | Open the emailed link within 72 hours. Calls can take 31 days to stop. It doesn't block scammers, political calls, charities, surveys or debt collectors |
 | Preapproved credit and insurance offers | https://www.optoutprescreen.com or 1-888-567-8688 | Five years online, or permanent by mailed form. It may ask for a Social Security number and birth date: the user enters those, never Claude |
-| Credit freeze | Each bureau's own site: Equifax, Experian, TransUnion | Free. It guards against new accounts in the user's name, and doesn't remove listings. The user does it |
+| Credit freeze | Links and phone numbers are in `stay-private.md` | Free. It guards against new accounts in the user's name, and doesn't remove listings. The user does it |
 | Smaller credit files | https://www.innovis.com/personal/securityFreeze and https://www.chexsystems.com (bank accounts) | Worth adding after identity theft. The user does it |
 
 For phone settings, spam texts, marketing email and New York's telemarketing rules, use `spam-calls-email.md`.
@@ -118,4 +119,4 @@ When a site refuses, tell the user that New York lawmakers can change this, and 
 
 ## Reporting
 
-Count these separately: confirmed removed, submitted, declined because of New York, hidden from Google, and hidden from Bing. Offer a recheck in about three months, because listings can come back.
+Count these separately: confirmed removed, submitted, declined because of New York, hidden from Google, and hidden from Bing. Offer a recheck, because listings can come back. See "Keep checking" in `stay-private.md`.

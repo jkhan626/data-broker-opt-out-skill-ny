@@ -12,7 +12,7 @@ Open a new chat in [Claude Desktop](https://claude.com/download) and paste this:
 >
 > Do it for me.
 
-That's it. There's nothing to install. Claude reads the instructions here, asks you one set of questions, and gets to work. It renames any tab that needs you to start with **👉 YOU**.
+That's it. You need a computer with Claude Desktop, but you don't need to install the skill. Claude reads the instructions here, asks you one set of questions, and gets to work. It renames any tab that needs you to start with **👉 YOU**.
 
 It works best with [Claude in Chrome](https://support.claude.com/en/articles/12012173) and your [email](#email) connected. If they aren't, Claude shows you how. If you'd like Claude to have the skill in every chat, you can also [install it](#install-it).
 
@@ -35,6 +35,7 @@ If the user shared this link and asked you to do it, start now. They don't need 
    - [reply-handling.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/reply-handling.md)
    - [spam-calls-email.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/spam-calls-email.md)
    - [speak-up.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/speak-up.md)
+   - [stay-private.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/stay-private.md)
    - [tracker.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/tracker.md)
    - [troubleshooting.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/troubleshooting.md)
 3. If you can't open the raw links, ask the user to [install the skill](#install-it) instead.
@@ -43,7 +44,7 @@ If the user shared this link and asked you to do it, start now. They don't need 
 
 ## What's different for New York
 
-New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, three of ten sites accepted the request, and seven refused. This version:
+New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, twelve sites or site groups were tried: four accepted the request, seven refused, and one couldn't be finished. Accepted doesn't always mean removed. This version:
 
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
@@ -52,6 +53,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - **Asks before contacting companies that may not have your information.** It could remove more, but it also gives them your name, email and city. You choose.
 - Checks whether your email was in a data breach, and lists the passwords for you to change.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
+- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, call screening, credit freezes and virtual card numbers, and checks again later for listings that come back.
 - **Tidies up after itself.** Claude goes through the emails this brings in, including Google's and any in your Spam folder, then marks them read and archives them. It never deletes them.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.
@@ -83,8 +85,8 @@ The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com
 ## What it can't do
 
 - **Guarantee removal.** A company may decline, or ignore a request.
-- **Keep you off for good.** Data can come back when a broker collects it again. Recheck every few months.
-- **Do the human parts.** You complete CAPTCHAs, legal certifications and terms. Claude fills in everything else, gathers them so you can do several at once, and renames those tabs to start with **👉 YOU**, so you can see which ones need you.
+- **Keep you off for good.** Data can come back when a broker collects it again. Recheck after 30 days, then every 60 to 90.
+- **Do the human parts.** You complete "I'm not a robot" checks (CAPTCHAs), legal certifications and terms. Claude fills in everything else, gathers them so you can do several at once, and renames those tabs to start with **👉 YOU**, so you can see which ones need you.
 - **Handle ID.** It won't enter Social Security numbers, ID documents, passwords or payment details.
 - **Give legal advice.**
 
@@ -147,6 +149,10 @@ If you mainly want less spam:
 To check for data breaches:
 
 > Check whether my email was in a data breach, and tell me which passwords to change.
+
+To give out less of your information from now on:
+
+> Help me hide my real email and phone number, and freeze my credit.
 
 To help a relative:
 
