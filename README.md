@@ -44,7 +44,7 @@ If the user shared this link and asked you to do it, start now. They don't need 
 
 ## What's different for New York
 
-New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, thirteen sites or site groups were tried: five accepted the request, seven refused, and one couldn't be finished. Accepted doesn't always mean removed. This version:
+New York has no broad consumer privacy law, so some sites refuse New Yorkers. In a test on December 30, 2026, thirteen sites or site groups were tried: six accepted the request and seven refused. Accepted doesn't always mean removed. This version:
 
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
@@ -53,7 +53,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - **Asks before contacting companies that may not have your information.** It could remove more, but it also gives them your name, email and city. You choose.
 - Checks whether your email was in a data breach, and lists the passwords for you to change.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
-- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, call screening, credit freezes and virtual card numbers, and checks again later for listings that come back.
+- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, call screening, credit freezes, virtual card numbers, a blur over your home on Google Maps and less app tracking, and checks again later for listings that come back.
 - **Tidies up after itself.** Claude goes through the emails this brings in, including Google's and any in your Spam folder, then marks them read and archives them. It never deletes them.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.

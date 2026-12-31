@@ -14,6 +14,8 @@ Don't hand over the whole page. Offer these as a short list, let the user pick, 
 4. **Freeze their credit** and get an IRS PIN
 5. **Fix weak and leaked passwords**
 6. **Virtual card numbers** for shopping online
+7. **Hide their home and profiles:** blur the house on Google Maps, and make social profiles harder to find
+8. **Stop apps tracking them**
 
 Open the right page for each one and explain the next click. The user creates accounts, enters passwords and Social Security numbers, and accepts terms. Record each finished one in the tracker, named "Protect: Name".
 
@@ -84,6 +86,21 @@ A virtual number hides the real card number from a store. Many people already ha
 - **Apple Pay:** uses a device number in place of the card number. https://support.apple.com/en-us/101554
 
 The user sets these up. Never enter or read a card number.
+
+## Hide their home and profiles
+
+- **Blur the house on Google Street View.** Only an owner or tenant can ask, and **a blur is permanent**, so make sure that they want it, for example if they may sell or rent out the home. In Google Maps, find the home in Street View, select **Report a problem**, then **My home**. Google asks the user to confirm who they are to the property and upload proof of address, such as a bill from the last 6 months. The user does that part, and covers their name and account numbers on it. Google says not to send government ID. https://support.google.com/maps/answer/15439776
+- **Facebook:** in Settings, open **Audience and visibility**, then **How people find and contact you**. Set who can look them up by email address and by phone number to **Friends** or **No one**. https://www.facebook.com/help/131297846947406
+- **LinkedIn:** edit **Public profile & URL**, and turn off public visibility, or only some sections. Someone looking for a job may want to leave it on. Search engines can take weeks or months to catch up. https://www.linkedin.com/help/linkedin/answer/a528138
+
+## Stop apps tracking them
+
+Phones give apps an advertising ID that companies use to link a person's activity.
+
+- **iPhone:** Settings > Privacy & Security > Tracking, then turn off **Allow Apps to Request to Track**. https://support.apple.com/en-us/102420
+- **Android:** Settings > Privacy > Ads > **Delete advertising ID**. The path can differ by phone. https://policies.google.com/technologies/ads
+
+They'll still see ads, and this doesn't remove any listing.
 
 ## Identity theft insurance
 
