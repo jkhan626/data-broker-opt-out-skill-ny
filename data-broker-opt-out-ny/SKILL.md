@@ -1,13 +1,13 @@
 ---
 name: data-broker-opt-out-ny
-description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, or continue removals they already started, even if they don't say "data broker".
+description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, contact New York lawmakers or sign petitions about data brokers and privacy, or continue removals they already started, even if they don't say "data broker".
 ---
 
 # Data broker opt-out for New York
 
 Find the sites that really hold the user's information, deal with those first, and carry each removal through to a confirmed result.
 
-The work has four steps. A user may start at the beginning, or ask for any step directly:
+The work has five steps. A user may start at the beginning, or ask for any step directly:
 
 | Step | The user might say | You produce |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ The work has four steps. A user may start at the beginning, or ask for any step 
 | 2. Write | "Write me the exact removal request for each site" | A ready-to-send request in the format each site needs |
 | 3. Connect | "Connect Chrome", "connect my email" | A working browser and email connection |
 | 4. Submit | "Use Chrome to go to each site and submit my request" | Submitted requests, and a tracker |
+| 5. Speak up | "Email my representatives", "find petitions I can sign" | Emails sent to their officials, and petitions filled in and ready to sign |
 
 **New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. If they live in another state, use the standard steps.
 
@@ -184,13 +185,19 @@ After each batch, update the tracker and tell the user:
 
 Keep "sent" and "confirmed" separate. Saying a request is done when the company hasn't answered gives the user false comfort.
 
+## Step 5. Speak up
+
+For New York residents, read `references/speak-up.md`. Sites can refuse New Yorkers because the state has no law against it, and the people using this skill are the ones who can ask for one.
+
+Offer this to every New York user. Bring it up in the first report that includes a refusal, and again before you finish if they haven't answered. Encourage them, then do the work: find their officials, write and send the emails they approve, find real petitions and fill them in, and draft complaints. It's always their choice. If they say no, don't ask again.
+
 ## Resuming
 
 Open the user's tracker and work from it alone. If its layout is different from this skill's, follow "Using a tracker the user already has" in `references/tracker.md` before you write to it. Before anything else, search the whole mailbox for new replies and unopened confirmation emails, and finish those. Request a new link if one has expired. Load the current list again, add new entries, and continue with the highest priority item that's still open.
 
 ## Finishing
 
-For New York residents, make sure Google's "Results about you" was offered for every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
+For New York residents, make sure step 5 was offered. Make sure Google's "Results about you" was offered for every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
 
 Search the High priority sites again to see whether the listings are gone, once the time each site gave has passed. Give the totals by status and what's still waiting.
 

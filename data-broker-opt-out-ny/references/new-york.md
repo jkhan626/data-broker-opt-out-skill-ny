@@ -6,7 +6,7 @@ Checked 2026-12-30. Site behavior and laws change: where a page says something d
 
 ## Why New York is different
 
-New York has no comprehensive consumer privacy law, so a broker can usually refuse a New Yorker's opt-out. The New York Privacy Act (S3044, 2025-2026 session) was still in a Senate committee when checked: https://www.nysenate.gov/legislation/bills/2025/S3044. A new session may bring a new bill number. If a law has passed since, tell the user, and test the refusing sites again.
+New York has no comprehensive consumer privacy law, so a broker can usually refuse a New Yorker's opt-out. Lawmakers considered two bills in the 2025-2026 session. S9088-A, which would let people delete their data from every registered broker with one request, passed the Senate but not the Assembly: https://www.nysenate.gov/legislation/bills/2025/S9088. The broader New York Privacy Act, S3044, stayed in committee. A new session brings new bill numbers. If a law has passed since, tell the user, and test the refusing sites again.
 
 Tell the user this at the start, in a sentence or two, so refusals don't come as a surprise. Some sites still remove listings by choice.
 
@@ -18,7 +18,8 @@ Tell the user this at the start, in a sentence or two, so refusals don't come as
 2. **Google's "Results about you".** Do this for everyone. It matters most for listings on sites that refuse.
 3. **Sites not tested yet.** Test one form per company or shared form.
 4. **Sites that refuse.** Log them, and don't spend the user's time there.
-5. **Fewer calls and mail.** Offer this at the end.
+5. **Speaking up.** Offer to write to their representatives and find petitions.
+6. **Fewer calls and mail.** Offer this at the end.
 
 ## What sites did
 
@@ -67,11 +68,9 @@ These are free, and open to residents of any state. The user does the steps that
 
 For phone settings, spam texts, marketing email and New York's telemarketing rules, use `spam-calls-email.md`.
 
-## If the user wants the law changed
+## Speaking up
 
-The lead sponsor of S3044 was Senator Kristen Gonzalez, and the Assembly version was A8158. The user can find their own senator at https://www.nysenate.gov/find-my-senator and their Assembly member at https://nyassembly.gov/mem/search/. Check whether their senator already sponsors the bill, so the message thanks them or asks them to join.
-
-Offer to draft a short email in the user's name with what happened to them. Show it, and send it only after a yes. Include their name and ZIP code, which show that they live in the district. Leave out the street address and phone number unless they want them in.
+When a site refuses, tell the user that New York lawmakers can change this, and offer to help with `speak-up.md`: emails to their representatives, petitions and complaints. Offer it to everyone before you finish.
 
 ## Reporting
 

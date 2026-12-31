@@ -21,9 +21,20 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
 - Uses Google's free "Results about you" tool to hide the listings that stay up. The page still exists, but it's harder to find.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
+- **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.
 
 **Built on [data-brokers-list](https://github.com/cvs0/data-brokers-list) by [cvs0](https://github.com/cvs0) and its [contributors](https://github.com/cvs0/data-brokers-list/graphs/contributors).** Their open list tells this skill which brokers exist and where to opt out. If the skill helps you, please give their project a star.
+
+## Help change the law
+
+New Yorkers get refused because the state has no law that stops it. In June 2026 the State Senate passed a bill, [S9088-A](https://www.nysenate.gov/legislation/bills/2025/S9088), that would let you tell every registered data broker to delete your information with one request. The Assembly didn't vote on it, so it has to be introduced again.
+
+Lawmakers need to hear from New Yorkers. It takes a few minutes. Say:
+
+> I live in New York. Email my representatives about data brokers, and find petitions I can sign.
+
+You see every email before it goes out, and you press the button on each petition.
 
 ## How it works
 
@@ -33,6 +44,7 @@ To begin, Claude asks for your **full name**, your **city and state**, and which
 2. **Write.** You get a ready-to-send request for each site, in the format it needs: a form, an email, or a link to visit and confirm.
 3. **Connect.** Claude helps you connect Chrome and your email, if they aren't connected yet.
 4. **Submit.** Claude works from High to Medium to Low, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
+5. **Speak up.** Claude offers to contact your representatives and find petitions, so that New York gets a law like other states have.
 
 The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers) every time.
 
