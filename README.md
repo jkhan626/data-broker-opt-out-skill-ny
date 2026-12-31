@@ -1,6 +1,6 @@
 # Data broker opt-out skill for New Yorkers
 
-A Claude skill that finds the people-search sites showing your address and phone number, and gets you removed where the site allows it. You approve what gets sent. There's nothing to code.
+A Claude skill that finds the people-search sites showing your address and phone number, and gets you removed where the site allows it. Say yes once, and Claude handles the rest. There's nothing to code.
 
 This is a New York version of [ghostayame/data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill), which did the hard work. Thank you to its authors.
 
@@ -12,7 +12,7 @@ Open a new chat in [Claude Desktop](https://claude.com/download) and paste this:
 >
 > Do it for me.
 
-That's it. You need a computer with Claude Desktop, but you don't need to install the skill. Claude reads the instructions here, asks you one set of questions, and gets to work. It renames any tab that needs you to start with **👉 YOU**.
+That's it. You need a computer with Claude Desktop, but you don't need to install the skill. Claude reads the instructions here, asks you one set of questions, and gets to work. **Say "yes, just handle it" and it won't keep asking:** it sends the requests, answers the replies, follows up, reports obvious spam, and can keep checking for two weeks, then turns the checks off. You can leave out any part, or stop at any time. It renames any tab that needs you to start with **👉 YOU**.
 
 Only have a phone? Claude can't fill in the forms from there, but it can search for you, then give you links and ready-to-paste requests to send yourself.
 
@@ -42,7 +42,7 @@ If the user shared this link and asked you to do it, start now. They don't need 
    - [troubleshooting.md](https://raw.githubusercontent.com/jkhan626/data-broker-opt-out-skill-ny/main/data-broker-opt-out-ny/references/troubleshooting.md)
 3. If you can't open the raw links, ask the user to [install the skill](#install-it) instead.
 
-"Do it" means start: ask the questions, then search. It doesn't approve sending their details anywhere. That takes the one yes described in SKILL.md.
+"Do it" means start: ask the questions in one message. It doesn't approve sending their details anywhere. That takes the one yes described in SKILL.md, and after that yes, just handle it without asking again.
 
 ## What's different for New York
 
@@ -79,7 +79,7 @@ To begin, Claude asks for your **full name**, your **city and state**, and your 
 1. **Find.** Claude searches the web and the major people-search sites, and lists each one that shows your information: what it shows, and the exact opt-out link. It looks each site up across every category in the broker list to find that link, and checks the site itself if there's no entry. Sites that visibly have your data are marked **High priority**. Then you choose whether to go further. If you do, Claude ranks the rest of the category you picked: the biggest and most visible sites are **Medium**, and the others are **Low**. These companies aren't known to have your information.
 2. **Write.** You get a ready-to-send request for each site, in the format it needs: a form, an email, or a link to visit and confirm.
 3. **Connect.** Claude helps you connect Chrome and your email, if they aren't connected yet.
-4. **Submit.** Claude starts with the High sites, goes on to Medium and Low only if you chose them, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
+4. **Submit.** Claude starts with the High sites, goes on to Medium and Low only if you chose them, and submits your request to each site. If you said "just handle it", it sends the emails too, and tells you afterwards. If you'd rather see them first, say so, and you approve the text and the list once. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
 5. **Speak up.** Claude offers to contact your representatives and find petitions, so that New York gets a law like other states have.
 
 The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers) every time.
@@ -169,7 +169,7 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 ## Your privacy
 
 - The skill contains no personal information and sends nothing to its authors.
-- Your details go to Claude, and to each company you approve a request to. A company needs something to match your record, so the skill uses your name, email, city and state, and asks before giving more.
+- Your details go to Claude, and to each company your yes covers. A company needs something to match your record, so the skill uses your name, email, city and state. It gives your address, ZIP code, phone number or birth year only if you've provided it for this, and only to Google or a site that requires it.
 - Contacting companies that may not have your information is optional, because each request gives them your name, email, city and state.
 - The breach check sends your email address to [Have I Been Pwned](https://haveibeenpwned.com), after you say it's OK. Claude never asks for your passwords.
 - Your city and state are used to pick out the right listings and match records.

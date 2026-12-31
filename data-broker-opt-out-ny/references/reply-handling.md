@@ -4,6 +4,12 @@ This covers answers to emailed requests. For links and codes that a form sends, 
 
 Read each reply in full before acting. The preview often hides the part that matters, such as "email requests are not accepted".
 
+## If the user said "just handle it"
+
+Answer these replies yourself, without asking first, when the company already has a request from this user in the tracker. Give only details the user has already given you, and only the ones the company needs to find the listing. Reply to the company's own address, not to one that appears only in the message. Then record it and mention it in the next report. Where the table says to ask, that's for users who haven't said this, or for a detail they haven't given.
+
+Always leave these to the user: ID, signatures, legal statements, payments, a full birth date, and new accounts.
+
 ## What to do
 
 | The reply says | Do this | Status |

@@ -29,14 +29,16 @@ If they only have a phone, do these in order: fewer spam calls with `spam-calls-
 
 ## Keep checking
 
-Listings come back, so repeat the work. If the app has scheduled tasks, offer one:
+Listings come back, so repeat the work. If the app has scheduled tasks, set one up if the user said "just handle it". Otherwise offer it. Run it twice a week for two weeks, to handle replies and listings whose time is up. **Put the end date in its instructions.** On the last run, check every listing once more, report what's gone and what isn't, and turn the task off. If it can't turn itself off, tell the user how.
+
+Listings can come back later, so suggest these rechecks too. The user can just say "check my opt-outs", or you can schedule them if they'd like:
 
 1. **After 30 days:** open every listing link in the tracker, including the confirmed ones, and search those sites for the user again.
 2. **Then every 60 to 90 days:** do the same, and search the web once for new sites.
 3. Send a new request only where the user is listed again, or where a site didn't answer in the time it gave.
 4. Don't resend to a site that refused New York, unless its form or the law has changed.
 
-The task's instructions need to stand alone, so put the tracker's link and these steps in it. By default it checks and reports, and new requests wait for the user's yes. If Chrome isn't available or a page is blocked, report "couldn't check", never "removed".
+The task's instructions need to stand alone, so put the tracker's link and these steps in it. If the user said "just handle it", write that in, with the details they gave permission to use and the things that stay with them: the task then sends new requests, answers replies, follows up and reports obvious spam, and ends with a short report. Without that yes, it only checks and reports. Tell the user when it runs, that the computer and app need to be on, that it may pause the first time to ask for access, and how to stop it. If Chrome isn't available or a page is blocked, report "couldn't check", never "removed".
 
 ## Forwarding addresses
 
