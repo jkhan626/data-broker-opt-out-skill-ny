@@ -37,14 +37,18 @@ One New York resident's results. "Accepted" means that the request went in, not 
 | Whitepages | Not finished | Use https://www.whitepages.com/suppression-requests. Get a yes for the phone number first. The form didn't refuse New York, but the phone call it needs never arrived, even with call screening off. See the call steps below |
 | FastPeopleSearch, CyberBackgroundChecks, SearchPeopleFree, SmartBackgroundChecks, AdvancedBackgroundChecks, PeopleFinders, FamilyTreeNow | Refused | The form rejects New York. All seven also answer emails with an automatic reply saying that they don't take privacy requests by email. The first five belong to one company, Mississippi Tornado Alley LLC. The separate privacy addresses that it and FamilyTreeNow list in California's data broker registry gave the same automatic reply |
 
-BeenVerified, MyLife, Nuwber, USPhoneBook and ClustrMaps weren't tested. Say so, and try them.
+These weren't settled on December 30, 2026. Say so, and try them once:
+
+- **BeenVerified:** https://www.beenverified.com/app/optout/search lets you pick NY and says that removal is free, but the search never finished loading. It removes one record online. For more, it says to email privacy@beenverified.com.
+- **USPhoneBook:** the form at https://privacy.usphonebook.com/optout says that it's for states with privacy laws. Search the site for the user first, because there's nothing to do if they aren't listed.
+- **MyLife:** the name search works at https://www.mylife.com. We didn't test a removal.
+- **Nuwber and ClustrMaps:** neither would open, even in Chrome. Don't try to get around a block.
 
 **A second source agrees about refusals.** The [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), kept by the journalist Yael Grauer, dropped FastPeopleSearch, FamilyTreeNow, USPhoneBook, CyberBackgroundChecks and TruePeopleSearch.com in December 2026, because they don't remove addresses for people in states without a privacy law. So expect USPhoneBook and TruePeopleSearch to refuse too. Try each once, and only if the user is listed there.
 
 Things that trip people up:
 
-- **Whitepages calls the user, and the code is on the web page.** A robot calls and asks for the four-digit code on the screen. A robot can't get past call screening, so **before** the call, the user turns off "Ask Reason for Calling", "Silence", Do Not Disturb and any spam-blocking app, then turns them back on afterwards. Only start the call when they say they're holding the phone. If it doesn't ring, select **I didn't receive a call. Please call again**. Try that once. If it still doesn't ring, check the phone's blocked and recent calls and the carrier's spam app, then stop asking for calls and use "I need to edit or remove a listing" at https://support.whitepages.com/hc/en-us/requests/new, after the user approves the message. It accepts a request there, but we don't know yet whether that gets a listing removed.
-- **BeenVerified** may accept only one opt-out for each email address.
+- **Whitepages calls the user, and the code is on the web page.** A robot calls and asks for the four-digit code on the screen. A robot can't get past call screening, so **before** the call, the user turns off "Ask Reason for Calling", "Silence", Do Not Disturb and any spam-blocking app, then turns them back on afterwards. Only start the call when they say they're holding the phone. If it doesn't ring, select **I didn't receive a call. Please call again**. Try that once. If it still doesn't ring, check the phone's blocked and recent calls and the carrier's spam app, then stop asking for calls and use "I need to edit or remove a listing" at https://support.whitepages.com/hc/en-us/requests/new, after the user approves the message. The form sends an automatic email that closes the request unless the user answers it, so reply to that email with the listing link and the same details. We don't know yet whether this gets a listing removed.
 - **Opting out is free.** Ignore offers of a report, a $1 trial, a membership or paid protection on the way through.
 
 ## Testing a site that might refuse
