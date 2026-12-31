@@ -16,10 +16,11 @@ Don't hand over the whole page. Offer these as a short list, let the user pick, 
 6. **Virtual card numbers** for shopping online
 7. **Hide their home and profiles:** blur the house on Google Maps, and make social profiles harder to find
 8. **Stop apps tracking them**
+9. **Lock their phone number** so nobody can steal it
 
 Open the right page for each one and explain the next click. The user creates accounts, enters passwords and Social Security numbers, and accepts terms. Record each finished one in the tracker, named "Protect: Name".
 
-If they only have a phone, do these in order: fewer spam calls with `spam-calls-email.md`, then number 4, then number 2.
+If they only have a phone, do these in order: fewer spam calls with `spam-calls-email.md`, then number 9, then number 4, then number 2.
 
 ## Keep checking
 
@@ -49,6 +50,19 @@ Start with new sign-ups. If they want to change old accounts, use the sender lis
 Google Voice gives people with a personal Gmail account a free US number, and warns about suspected spam calls: https://support.google.com/voice/answer/9249103. They need a phone number already, to set it up. Suggest it for stores, deliveries, online selling and forms that insist on a number.
 
 Tell them before they choose it: the free version can't call 911. They should keep their real number for banks, doctors and sign-in codes.
+
+## Lock their phone number
+
+A thief who has someone's personal details can trick a phone company into moving the number to another phone. Then the thief gets the sign-in codes sent by text. The big carriers have free locks against this. The account owner usually has to turn them on:
+
+- **Verizon:** turn on both **SIM Protection** and **Number Lock**. In the app, open the profile and settings page, then **Security**. The first blocks SIM changes, and the second blocks moving the number to another carrier. https://www.verizon.com/support/knowledge-base-309293/
+- **AT&T:** turn on **Wireless Account Lock** in the app, under the person icon. https://www.att.com/wirelessaccountlock
+- **T-Mobile:** look for **SIM Protection** and **Port Out Protection** in the app or account settings. We couldn't open its page to check the steps, so follow what the page says. https://www.t-mobile.com/support/plans-features/sim-protection/
+- **Another carrier:** ask it for a "port-out lock" or "SIM lock", and for a PIN on the account.
+
+Tell them to turn the lock off before they change phones or carriers, and then turn it back on. On Verizon, SIM Protection takes 15 minutes to switch off.
+
+For email and banking, an authentication app is safer than codes by text. If their phone suddenly loses service for no reason, they should call the carrier from another phone right away, then change their passwords. https://consumer.ftc.gov/consumer-alerts/2019/10/sim-swap-scams-how-protect-yourself
 
 ## Screen calls and texts
 

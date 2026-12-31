@@ -53,7 +53,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - **Asks before contacting companies that may not have your information.** It could remove more, but it also gives them your name, email and city. You choose.
 - Checks whether your email was in a data breach, and lists the passwords for you to change.
 - Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
-- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, call screening, credit freezes, virtual card numbers, a blur over your home on Google Maps and less app tracking, and checks again later for listings that come back.
+- **Helps you stay private from now on, for free.** Claude helps you set up forwarding addresses that hide your real email, a second phone number, a lock that stops thieves from taking over your number, call screening, credit freezes, virtual card numbers, a blur over your home on Google Maps and less app tracking, and checks again later for listings that come back.
 - **Tidies up after itself.** Claude goes through the emails this brings in, including Google's and any in your Spam folder, then marks them read and archives them. It never deletes them.
 - **Helps you change the law.** Claude finds your state and federal representatives, writes and sends the emails you approve, finds petitions and gets them ready for you to sign.
 - Never claims that you live in another state.
