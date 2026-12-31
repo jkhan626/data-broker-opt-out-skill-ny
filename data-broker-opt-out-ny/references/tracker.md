@@ -17,7 +17,7 @@ Tell the user where it is and that it's private to them unless they share it.
 | Site | Name from the list, or the site's own name if it isn't on the list |
 | Category | The list category |
 | Status | One of the statuses below |
-| Priority | High, Medium or Low. High means the user's information was found there |
+| Priority | High, Medium, Low or None. High means the user's information was found there. None means no record found, or not applicable |
 | Found | Listed, Possible match, No record found, Couldn't check, or Not searchable |
 | What it shows | The kinds of information only, such as "address, phone, relatives" |
 | Listing link | The user's page on the site, if there is one |
@@ -41,7 +41,7 @@ Keep personal details out of it. "Shows home address" is enough; the address isn
 | Needs you | Waiting for the user |
 | Check email | Submitted, but it isn't active until an emailed link or code is used |
 | Submitted | Sent, but the company hasn't confirmed the result |
-| Confirmed | The company or site says it's done |
+| Confirmed | The company or site says it's done. If there's a listing link, open it once the time the site gave has passed. Tell the user the listing is gone only after you've seen that it is |
 | No record found | Searched, or the company replied that it holds nothing |
 | Covered | Handled by another site's opt-out |
 | Declined | The company refused |

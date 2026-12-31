@@ -75,7 +75,7 @@ If Chrome or email isn't connected, add the setup link, and say that Chrome need
 - Use People search as the category, and skip pass B. Offer it once at the end.
 - Don't stop between steps to ask whether to continue. Find, write, submit and confirm in one run.
 - Give a short update after each batch, not a long report.
-- Save questions and human checks, and bring them together in one go.
+- Save questions and human checks, and bring them together in one go. Some sites need more than the yes covers, such as a birth year, ZIP code, street address or phone number. Do the sites that don't first. Then ask once for all the extra details, saying which site needs which, only for sites that list the user. They can say no to any of them.
 - Do sites with a short time limit or a phone call, such as PeopleConnect and Whitepages, last, when the user is there.
 - Save every offer for one list at the end, including step 5: reports to Bing, other companies, spam calls and email, a breach check, staying private from now on, a scheduled recheck, and contacting lawmakers. This one list replaces the separate offers in "Finishing", and don't offer another category.
 

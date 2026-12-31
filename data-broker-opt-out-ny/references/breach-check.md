@@ -25,7 +25,7 @@ Give a short list, most urgent first:
 | Example App | 2023 | Email, phone | No password to change. Expect more spam and scam texts |
 
 - **Password leaked:** change it there, and on every site where the user used the same one. Start with email, banking and phone accounts.
-- **Social Security number or bank details leaked:** suggest a credit freeze. See `new-york.md`.
+- **Social Security number or bank details leaked:** suggest a credit freeze. The links are in `stay-private.md`.
 - **Only email, phone or address leaked:** nothing to change. Warn them that scam messages may use those details.
 
 Then suggest a different password for each site, kept in a password manager, and two-step sign-in for email and banking.
