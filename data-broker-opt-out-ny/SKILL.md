@@ -1,6 +1,6 @@
 ---
 name: data-broker-opt-out-ny
-description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, or continue removals they already started, even if they don't say "data broker".
+description: For New York residents. Finds where a person's own information is exposed on data broker and people-search sites, then gets it removed. Asks for their full name, city and state, searches for real listings, ranks those first, writes the exact removal request for each site, and submits them through Chrome and email. Use it whenever someone asks to search the internet for what's out there about them, list the sites exposing their personal information, write or send opt-out or removal requests, opt out of data brokers, get off people-search sites, cut down on spam calls, texts, emails or junk mail, or continue removals they already started, even if they don't say "data broker".
 ---
 
 # Data broker opt-out for New York
@@ -17,6 +17,8 @@ The work has four steps. A user may start at the beginning, or ask for any step 
 | 4. Submit | "Use Chrome to go to each site and submit my request" | Submitted requests, and a tracker |
 
 **New York first.** If the user lives in New York State, read `references/new-york.md` before step 1. Where it differs from the steps below, follow it, except for the rules that always apply. If they live in another state, use the standard steps.
+
+If they only want fewer spam calls, texts, emails or junk mail, go straight to `references/spam-calls-email.md`. They don't need the steps above.
 
 If they ask for a later step first, do the earlier ones they need, briefly. Don't make them start over.
 
@@ -188,7 +190,7 @@ Open the user's tracker and work from it alone. If its layout is different from 
 
 ## Finishing
 
-For New York residents, make sure Google's "Results about you" was offered for every listing that's still up, then offer the call and mail opt-outs in `references/new-york.md`.
+For New York residents, make sure Google's "Results about you" was offered for every listing that's still up, then offer to cut down on spam calls, texts, emails and junk mail with `references/spam-calls-email.md`.
 
 Search the High priority sites again to see whether the listings are gone, once the time each site gave has passed. Give the totals by status and what's still waiting.
 

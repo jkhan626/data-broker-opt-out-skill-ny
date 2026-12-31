@@ -65,7 +65,13 @@ These are free, and open to residents of any state. The user does the steps that
 | Preapproved credit and insurance offers | https://www.optoutprescreen.com or 1-888-567-8688 | Five years online, or permanent by mailed form. It may ask for a Social Security number and birth date: the user enters those, never Claude |
 | Credit freeze | Each bureau's own site: Equifax, Experian, TransUnion | Free. It guards against new accounts in the user's name, and doesn't remove listings. The user does it |
 
-For scam calls, suggest the phone's or carrier's own call blocking. Report illegal calls at donotcall.gov.
+For phone settings, spam texts, marketing email and New York's telemarketing rules, use `spam-calls-email.md`.
+
+## If the user wants the law changed
+
+The lead sponsor of S3044 was Senator Kristen Gonzalez, and the Assembly version was A8158. The user can find their own senator at https://www.nysenate.gov/find-my-senator and their Assembly member at https://nyassembly.gov/mem/search/. Check whether their senator already sponsors the bill, so the message thanks them or asks them to join.
+
+Offer to draft a short email in the user's name with what happened to them. Show it, and send it only after a yes. Include their name and ZIP code, which show that they live in the district. Leave out the street address and phone number unless they want them in.
 
 ## Reporting
 

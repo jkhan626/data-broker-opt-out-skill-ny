@@ -20,7 +20,7 @@ New York has no broad consumer privacy law, so some sites refuse New Yorkers. In
 - Starts with sites that accept New Yorkers.
 - Doesn't waste your time on sites known to refuse, or on emails they don't read.
 - Uses Google's free "Results about you" tool to hide the listings that stay up. The page still exists, but it's harder to find.
-- Helps cut down on sales calls and preapproved credit offers. It can't stop scam calls.
+- Helps cut down on spam calls, texts, marketing email and junk mail. It can't stop scammers completely.
 - Never claims that you live in another state.
 
 **Built on [data-brokers-list](https://github.com/cvs0/data-brokers-list) by [cvs0](https://github.com/cvs0) and its [contributors](https://github.com/cvs0/data-brokers-list/graphs/contributors).** Their open list tells this skill which brokers exist and where to opt out. If the skill helps you, please give their project a star.
@@ -93,6 +93,10 @@ You can also ask for one step at a time:
 > Write me the exact removal request to send to each of these sites.
 
 > Now use Chrome to go to each site and submit my request. Send the emails from my connected account, and keep the replies out of my inbox.
+
+If you mainly want less spam:
+
+> I live in New York. Help me cut down on spam calls, texts and emails.
 
 Later, to carry on:
 
